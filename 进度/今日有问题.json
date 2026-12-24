@@ -1,19 +1,19 @@
 {
   "date": "2026-12-24",
-  "total": 69,
+  "total": 72,
   "byKind": {
-    "已改政策": 15,
-    "禁播": 32,
-    "版权问题": 19,
+    "已改政策": 16,
+    "禁播": 33,
+    "版权问题": 20,
     "黄标": 3
   },
   "byClaim": {
-    "仅视频": 29,
-    "仅音乐": 20,
+    "仅视频": 30,
+    "仅音乐": 21,
     "音乐+视频": 2
   },
-  "checkedChannels": 329,
-  "shots": 31,
+  "checkedChannels": 336,
+  "shots": 32,
   "videos": [
     {
       "email": "nobitaafang@gmail.com",
@@ -978,6 +978,48 @@
       "videoId": "5wVxNM_XXvk",
       "title": "Dilenci sandıkları adam gizli Ejderha Prensi çıktı; ona inanan kadına taç taktı!",
       "link": "https://www.youtube.com/watch?v=5wVxNM_XXvk",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "Drama Rápido",
+      "kind": "禁播",
+      "claimCase": "仅视频",
+      "drama": "【好有本领】涅槃之战",
+      "musicCount": 0,
+      "policy": "",
+      "videoId": "JTBA4mcB3HM",
+      "title": "Tras 3 años, la heredera volvió y destapó la conspiración familiar: Historia completa",
+      "link": "https://www.youtube.com/watch?v=JTBA4mcB3HM",
+      "shot": "JTBA4mcB3HM.png",
+      "shotPath": "D:\\grok\\_b_trial\\四台开跑\\禁播收集四台\\data\\结果\\电脑D\\screenshots\\JTBA4mcB3HM.png"
+    },
+    {
+      "email": "alwlw1844@gmail.com",
+      "channel": "혈통의가면이야기",
+      "kind": "版权问题",
+      "claimCase": "仅音乐",
+      "drama": "I Miss You",
+      "musicCount": 1,
+      "policy": "",
+      "videoId": "HTVnyAnTevY",
+      "title": "학비를 위해 찾아간 재벌 후계자, 임시 가이드에게 마음을 연 이유는? 완결편",
+      "link": "https://www.youtube.com/watch?v=HTVnyAnTevY",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "nobitaafang@gmail.com",
+      "channel": "حكايا القلوب",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "_s-cJl3wAnw",
+      "title": "ظنت أن زوجها وراء انهيار عائلتها، حتى اكتشفت الحقيقة التي قلبت كل شيء | القصة كاملة",
+      "link": "https://www.youtube.com/watch?v=_s-cJl3wAnw",
       "shot": "",
       "shotPath": ""
     }
