@@ -1,0 +1,144 @@
+{
+  "results": [
+    {
+      "group": "1",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_AdictaAlDrama_i28JN_3ZwXs_.png\n  Uploading: ban_AlphaMax_Drama_7oIbf9xyNfE_.png\n  Uploading: poster_file_.png\n  Uploading: poster_file_02_.png\n  Uploading: poster_file_03_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "5",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Move_Aside_I_m_the_Elven_Queen_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: ban_CocoLeaf_Drama_8oRI0M4wKJc_.png\n  Uploading: poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png\n  Uploading: poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "6",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Su_hermano_el_sacrificio_del_drag_n_.png\n  Uploading: poster_El_Dios_Le_n_entra_en_modo_bestia_.png\n  Uploading: ban_AdictaAlDrama_FLlhSiuyuME_.png\n  Uploading: poster_Runaway_Single_Mom_and_Her_Billionaire_Hubby_.png\n  Uploading: poster_Surf_God_s_Revenge_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "7",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_THERE_ARE_NO_BAD_DOGS_.png\n  Uploading: ban_Lulo_dramas_0ijcElbr6P0_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "8",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\n  Uploading: ban_DramaSpillish_iw7fM9LA_WI_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: poster_They_Benched_a_Legend_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "9",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Excalibur_Came_From_My_Bathtub_.png\n  Uploading: poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png\n  Uploading: ban_BerryMoon_Drama_QMXqXbzsYUc_.png\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\n  Uploading: poster_Move_Aside_I_m_the_Elven_Queen_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "12",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_BingeBloom_TV_3970WY24t3w_.png\n  Uploading: poster_The_Lycan_King_Owes_Him_Everything_.png\n  Uploading: poster_My_Wolfless_Husband_Is_the_Wolf_God_.png\n  Uploading: poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "16",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: poster_Move_Aside_I_m_the_Elven_Queen_.png\n  Uploading: ban_PerlasDram_ticas_0uEljdIei0g_.png\n  Uploading: poster_THERE_ARE_NO_BAD_DOGS_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "17",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 1 unique attachment(s)...\n  Uploading: ban_RiotRise_Stories_ZtHkP8Q0oPc_.png\nUploaded 1 unique file(s) into 1 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "24",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_My_Wolfless_Husband_Is_the_Wolf_God_.png\n  Uploading: poster_The_Hidden_Don_Returns_For_His_Sister_.png\n  Uploading: poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png\n  Uploading: ban_DreamNest_Drama_s8q0VflVP44_.png\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    }
+  ]
+}

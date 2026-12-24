@@ -1,0 +1,200 @@
+{
+  "results": [
+    {
+      "group": "2",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_AdictaAlDrama_M3kolWRpeXw_.png\n  Uploading: poster_Claimed_by_the_Merman_I_Saved_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_The_Wolfless_Carpenter_Rules_the_World_.png\n  Uploading: poster_Lunar_Hunt_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "3",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 4 unique attachment(s)...\n  Uploading: ban_CherryBox_Drama_rjuRvsD7ce8_.png\n  Uploading: poster_file_.png\n  Uploading: poster_Cinta_Bagaikan_Api_yang_Meredup_.png\n  Uploading: poster_IT_.png\nUploaded 4 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "5",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 2 unique attachment(s)...\n  Uploading: ban_CocoLeaf_Drama_3qQBE03ddMY_.png\n  Uploading: poster_The_Tempted_DILF_Is_My_Professor_.png\nUploaded 2 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "7",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: ban_Heartstring-y0y_zJQbQhfIYUk_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: poster_They_Benched_a_Legend_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "9",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_My_Bully_Is_Losing_Control_Over_Me_.png\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\n  Uploading: ban_EchoesOfLoveHQ_Vacc16ChjqI_.png\n  Uploading: poster_Married_to_My_Triplets_Alpha_Dad_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "12",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: ban_HappyNest_Drama_YwL2c6pxmg8_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "13",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: ban_NovaNest_Drama_bkxGwVV9DQ4_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "14",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_Heart_Skip_Central_Rf8Cmy6n3ds_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "15",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: ban_BerryMoon_Drama_1kCDVeca128_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "18",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_Twistora_Drama_61yUR7h-dzE_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "20",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_CocoLeaf_Drama_3CUhyXwHWig_.png\n  Uploading: poster_The_Wolfless_Carpenter_Rules_the_World_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_Never_Lock_Out_a_Billionaire_Heiress_Before_Christmas_.png\n  Uploading: poster_Lunar_Hunt_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "21",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_Twistora_Drama_xrBBOQnSGo8_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "22",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Dragon_s_Bride_.png\n  Uploading: poster_The_Daughter_of_Creation_Awakens_Her_Sword_.png\n  Uploading: ban_VelvetLeaf_Drama_n-we94WTWHg_.png\n  Uploading: poster_The_Wolfless_Carpenter_Rules_the_World_.png\n  Uploading: poster_The_Bride_of_the_Ice_Dragon_King_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "24",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: ban_MangoTree_Drama_VrLiypgO-3s_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    }
+  ]
+}

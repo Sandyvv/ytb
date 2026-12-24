@@ -1,0 +1,88 @@
+{
+  "results": [
+    {
+      "group": "2",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Wolfless_Carpenter_Rules_the_World_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_Claimed_by_the_Merman_I_Saved_.png\n  Uploading: poster_Lunar_Hunt_.png\n  Uploading: ban_AdictaAlDrama_M3kolWRpeXw_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "3",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_AmberCloud_Drama_K0AUSDHWsK8_.png\n  Uploading: poster_The_Last_Archangel_.png\n  Uploading: poster_Sacrificed_to_the_Minotaur_King_.png\n  Uploading: poster_The_Dog_Never_Barked_.png\n  Uploading: poster_My_Billionaire_Divorce_Squad_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "4",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 2 unique attachment(s)...\n  Uploading: poster_The_Tempted_DILF_Is_My_Professor_.png\n  Uploading: ban_Dramahedron_AciigFbLveA_.png\nUploaded 2 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "15",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_Love_Bites_0qLFBtqsZPQ_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_I_Hope_This_Doesn_t_Find_You_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "19",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 2 unique attachment(s)...\n  Uploading: poster_Secretamente_Enamorada_de_Su_Hermano_.png\n  Uploading: ban_DreamyBox_Drama_tA9hcog7oJQ_.png\nUploaded 2 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    },
+    {
+      "group": "22",
+      "exit_code": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"identity\": \"user\",\n  \"data\": {\n    \"can_submit_again\": true\n  }\n}\n",
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_CocoLeaf_Drama_3CUhyXwHWig_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_Never_Lock_Out_a_Billionaire_Heiress_Before_Christmas_.png\n  Uploading: poster_The_Wolfless_Carpenter_Rules_the_World_.png\n  Uploading: poster_Lunar_Hunt_.png\nUploaded 5 unique file(s) into 2 field(s)\n",
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "status": "success"
+    }
+  ]
+}

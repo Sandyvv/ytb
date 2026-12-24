@@ -1,0 +1,2855 @@
+{
+  "results": [
+    {
+      "group": "1",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Bought for One Heir, Wanted by Two",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "OVER MY DEAD BODY",
+        "Merry Christmas, You're Fired"
+      ],
+      "links": 63,
+      "rights": [
+        "submit-assets-hash-0303\\001\\ban_AlphaMax_Drama_YLdT0EM51ic_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\001\\poster_Bought_for_One_Heir_Wanted_by_Two_.png",
+        "submit-assets-hash-0303\\001\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\001\\poster_OVER_MY_DEAD_BODY_.png",
+        "submit-assets-hash-0303\\001\\poster_Merry_Christmas_You_re_Fired_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_AlphaMax_Drama_YLdT0EM51ic_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "2",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Reborn to Choose the Rogue King",
+        "He Betrayed Me in Court to Win a Game",
+        "For 30 Years, My In-Laws Mocked Me in Greek",
+        "Done Being His Secret Girlfriend"
+      ],
+      "links": 38,
+      "rights": [
+        "submit-assets-hash-0303\\002\\ban_AlphaMax_Drama_5gok2DZ-2iA_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\002\\poster_Reborn_to_Choose_the_Rogue_King_.png",
+        "submit-assets-hash-0303\\002\\poster_He_Betrayed_Me_in_Court_to_Win_a_Game_.png",
+        "submit-assets-hash-0303\\002\\poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png",
+        "submit-assets-hash-0303\\002\\poster_Done_Being_His_Secret_Girlfriend_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_AlphaMax_Drama_5gok2DZ-2iA_.png\n  Uploading: poster_He_Betrayed_Me_in_Court_to_Win_a_Game_.png\n  Uploading: poster_Reborn_to_Choose_the_Rogue_King_.png\n  Uploading: poster_Done_Being_His_Secret_Girlfriend_.png\n  Uploading: poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "3",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The $100,000,000 Security Guard",
+        "The Lion God Goes Full Beast Mode",
+        "Don't Mess with the Big Guy, He's a Basketball Legend",
+        "Randomly Matched with a Billionaire Bride"
+      ],
+      "links": 33,
+      "rights": [
+        "submit-assets-hash-0303\\003\\ban_AmberCloud_Drama_pGQZoEl5ZX0_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\003\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\003\\poster_The_Lion_God_Goes_Full_Beast_Mode_.png",
+        "submit-assets-hash-0303\\003\\poster_Don_t_Mess_with_the_Big_Guy_He_s_a_Basketball_Legend_.png",
+        "submit-assets-hash-0303\\003\\poster_Randomly_Matched_with_a_Billionaire_Bride_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Randomly_Matched_with_a_Billionaire_Bride_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_The_Lion_God_Goes_Full_Beast_Mode_.png\n  Uploading: poster_Don_t_Mess_with_the_Big_Guy_He_s_a_Basketball_Legend_.png\n  Uploading: ban_AmberCloud_Drama_pGQZoEl5ZX0_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "4",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Bought for One Heir, Wanted by Two",
+        "The Dragon King's Plus-Size Nanny",
+        "The Chosen Beggar Last Blood of the North",
+        "Merry Christmas, You're Fired"
+      ],
+      "links": 23,
+      "rights": [
+        "submit-assets-hash-0303\\004\\ban_BlueMoon_Drama_NWAWF-4LE2s_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\004\\poster_Bought_for_One_Heir_Wanted_by_Two_.png",
+        "submit-assets-hash-0303\\004\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\004\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\004\\poster_Merry_Christmas_You_re_Fired_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: ban_BlueMoon_Drama_NWAWF-4LE2s_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "5",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "The Dragon King's Plus-Size Nanny",
+        "The Chosen Beggar Last Blood of the North",
+        "Merry Christmas, You're Fired"
+      ],
+      "links": 19,
+      "rights": [
+        "submit-assets-hash-0303\\005\\ban_AdictaAlDrama_oPPxkxKmzE4_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\005\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\005\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\005\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\005\\poster_Merry_Christmas_You_re_Fired_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_AdictaAlDrama_oPPxkxKmzE4_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "6",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Chosen Beggar Last Blood of the North",
+        "Claimed by the Merman I Saved",
+        "Lunar Hunt",
+        "The Wolfless Carpenter Rules the World"
+      ],
+      "links": 15,
+      "rights": [
+        "submit-assets-hash-0303\\006\\ban_AdictaAlDrama_M3kolWRpeXw_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\006\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\006\\poster_Claimed_by_the_Merman_I_Saved_.png",
+        "submit-assets-hash-0303\\006\\poster_Lunar_Hunt_.png",
+        "submit-assets-hash-0303\\006\\poster_The_Wolfless_Carpenter_Rules_the_World_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: ban_AdictaAlDrama_M3kolWRpeXw_.png\n  Uploading: poster_The_Wolfless_Carpenter_Rules_the_World_.png\n  Uploading: poster_Claimed_by_the_Merman_I_Saved_.png\n  Uploading: poster_Lunar_Hunt_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "7",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "For 30 Years, My In-Laws Mocked Me in Greek",
+        "Don't Mess with the Big Guy, He's a Basketball Legend",
+        "Married to My Triplets' Alpha Dad",
+        "The Lion God Goes Full Beast Mode"
+      ],
+      "links": 13,
+      "rights": [
+        "submit-assets-hash-0303\\007\\ban_DramaFizz_5O40Ujm1LRg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\007\\poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png",
+        "submit-assets-hash-0303\\007\\poster_Don_t_Mess_with_the_Big_Guy_He_s_a_Basketball_Legend_.png",
+        "submit-assets-hash-0303\\007\\poster_Married_to_My_Triplets_Alpha_Dad_.png",
+        "submit-assets-hash-0303\\007\\poster_The_Lion_God_Goes_Full_Beast_Mode_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Lion_God_Goes_Full_Beast_Mode_.png\n  Uploading: poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png\n  Uploading: poster_Don_t_Mess_with_the_Big_Guy_He_s_a_Basketball_Legend_.png\n  Uploading: ban_DramaFizz_5O40Ujm1LRg_.png\n  Uploading: poster_Married_to_My_Triplets_Alpha_Dad_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "8",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Chosen Beggar Last Blood of the North",
+        "The Reject Is the War God",
+        "The Chosen Beggar: Last Blood of the North",
+        "The Dragon King's Plus-Size Nanny"
+      ],
+      "links": 9,
+      "rights": [
+        "submit-assets-hash-0303\\008\\ban_AlphaMax_Drama_rvqnOk455p0_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\008\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\008\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\008\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 4 unique attachment(s)...\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: ban_AlphaMax_Drama_rvqnOk455p0_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\nUploaded 4 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "9",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Chosen Beggar: Last Blood of the North",
+        "Done Being His Secret Girlfriend",
+        "Claimed by the Ruthless Mafia Boss",
+        "My Husband Didn't Know I Could Hear"
+      ],
+      "links": 9,
+      "rights": [
+        "submit-assets-hash-0303\\009\\ban_Heartstring-y0y_pOJsfEOlj9A_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\009\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\009\\poster_Done_Being_His_Secret_Girlfriend_.png",
+        "submit-assets-hash-0303\\009\\poster_Claimed_by_the_Ruthless_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\009\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: ban_Heartstring-y0y_pOJsfEOlj9A_.png\n  Uploading: poster_Done_Being_His_Secret_Girlfriend_.png\n  Uploading: poster_Claimed_by_the_Ruthless_Mafia_Boss_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "10",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Chosen Beggar Last Blood of the North",
+        "He Regrets Giving His Favoritism to the Wrong Person",
+        "The Reject Is the War God",
+        "The Chosen Beggar: Last Blood of the North"
+      ],
+      "links": 8,
+      "rights": [
+        "submit-assets-hash-0303\\010\\ban_AmberCloud_Drama_TgmBP1STWVg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\010\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\010\\poster_He_Regrets_Giving_His_Favoritism_to_the_Wrong_Person_.png",
+        "submit-assets-hash-0303\\010\\poster_The_Reject_Is_the_War_God_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 4 unique attachment(s)...\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_He_Regrets_Giving_His_Favoritism_to_the_Wrong_Person_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: ban_AmberCloud_Drama_TgmBP1STWVg_.png\nUploaded 4 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "11",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Bone Marrow For His First Love",
+        "The Dragon King's Plus-Size Nanny",
+        "The $100,000,000 Security Guard",
+        "Married to My Triplets' Alpha Dad"
+      ],
+      "links": 7,
+      "rights": [
+        "submit-assets-hash-0303\\011\\ban_Crush_Reels_LE93bB4ud6E_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\011\\poster_Bone_Marrow_For_His_First_Love_.png",
+        "submit-assets-hash-0303\\011\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\011\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\011\\poster_Married_to_My_Triplets_Alpha_Dad_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Married_to_My_Triplets_Alpha_Dad_.png\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: ban_Crush_Reels_LE93bB4ud6E_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "12",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Billionaire Divorce Squad",
+        "The Last Archangel",
+        "Sacrificed to the Minotaur King",
+        "The Dog Never Barked"
+      ],
+      "links": 7,
+      "rights": [
+        "submit-assets-hash-0303\\012\\ban_AmberCloud_Drama_K0AUSDHWsK8_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\012\\poster_My_Billionaire_Divorce_Squad_.png",
+        "submit-assets-hash-0303\\012\\poster_The_Last_Archangel_.png",
+        "submit-assets-hash-0303\\012\\poster_Sacrificed_to_the_Minotaur_King_.png",
+        "submit-assets-hash-0303\\012\\poster_The_Dog_Never_Barked_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Dog_Never_Barked_.png\n  Uploading: poster_My_Billionaire_Divorce_Squad_.png\n  Uploading: ban_AmberCloud_Drama_K0AUSDHWsK8_.png\n  Uploading: poster_Sacrificed_to_the_Minotaur_King_.png\n  Uploading: poster_The_Last_Archangel_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "13",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Tempted DILF Is My Professor"
+      ],
+      "links": 7,
+      "rights": [
+        "submit-assets-hash-0303\\013\\ban_DreamNest_Drama_yhD0aA3f2Lo_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\013\\poster_The_Tempted_DILF_Is_My_Professor_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 2 unique attachment(s)...\n  Uploading: ban_DreamNest_Drama_yhD0aA3f2Lo_.png\n  Uploading: poster_The_Tempted_DILF_Is_My_Professor_.png\nUploaded 2 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "14",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "The Dragon King's Plus-Size Nanny",
+        "Bone Marrow For His First Love",
+        "The Chosen Beggar Last Blood of the North"
+      ],
+      "links": 6,
+      "rights": [
+        "submit-assets-hash-0303\\014\\ban_CherryBox_Drama_v-idpV7z0bI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\014\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\014\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\014\\poster_Bone_Marrow_For_His_First_Love_.png",
+        "submit-assets-hash-0303\\014\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: ban_CherryBox_Drama_v-idpV7z0bI_.png\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "15",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "The $100,000,000 Security Guard",
+        "OVER MY DEAD BODY"
+      ],
+      "links": 5,
+      "rights": [
+        "submit-assets-hash-0303\\015\\ban_AmberCloud_Drama_pSac2nBH3V4_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\015\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\015\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\015\\poster_OVER_MY_DEAD_BODY_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 4 unique attachment(s)...\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: ban_AmberCloud_Drama_pSac2nBH3V4_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\nUploaded 4 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "16",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "The Reject Is the War God",
+        "The $100,000,000 Security Guard"
+      ],
+      "links": 5,
+      "rights": [
+        "submit-assets-hash-0303\\016\\ban_Lulo_dramas_cjiHbNfb_qE_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\016\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\016\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\016\\poster_The_100_000_000_Security_Guard_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 4 unique attachment(s)...\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: ban_Lulo_dramas_cjiHbNfb_qE_.png\nUploaded 4 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "17",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Before We Break One Last Shot",
+        "The Reject Is the War God",
+        "The Chosen Beggar: Last Blood of the North",
+        "The $100,000,000 Security Guard"
+      ],
+      "links": 4,
+      "rights": [
+        "submit-assets-hash-0303\\017\\ban_Lulo_dramas_cj2y7Tp-fEo_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\017\\poster_Before_We_Break_One_Last_Shot_.png",
+        "submit-assets-hash-0303\\017\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\017\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\017\\poster_The_100_000_000_Security_Guard_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: ban_Lulo_dramas_cj2y7Tp-fEo_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "18",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Claimed by the Ruthless Mafia Boss",
+        "The $100,000,000 Security Guard",
+        "They Benched a Legend",
+        "The Dragon King's Plus-Size Nanny"
+      ],
+      "links": 4,
+      "rights": [
+        "submit-assets-hash-0303\\018\\ban_Heartbeat_Moment_Theater_PatLbW6acuU_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\018\\poster_Claimed_by_the_Ruthless_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\018\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\018\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\018\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_Claimed_by_the_Ruthless_Mafia_Boss_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: ban_Heartbeat_Moment_Theater_PatLbW6acuU_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "21",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "The Reject Is the War God",
+        "OVER MY DEAD BODY",
+        "The $100,000,000 Security Guard"
+      ],
+      "links": 4,
+      "rights": [
+        "submit-assets-hash-0303\\021\\ban_DreamyBox_Drama_l8pbeyeRZYM_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\021\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\021\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\021\\poster_OVER_MY_DEAD_BODY_.png",
+        "submit-assets-hash-0303\\021\\poster_The_100_000_000_Security_Guard_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: ban_DreamyBox_Drama_l8pbeyeRZYM_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "22",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "Bone Marrow For His First Love",
+        "They Benched a Legend",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 4,
+      "rights": [
+        "submit-assets-hash-0303\\022\\ban_Heartbeat_Moment_Theater_ZmPIgnhtobA_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\022\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\022\\poster_Bone_Marrow_For_His_First_Love_.png",
+        "submit-assets-hash-0303\\022\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\022\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_Heartbeat_Moment_Theater_ZmPIgnhtobA_.png\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "23",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "Bought for One Heir, Wanted by Two",
+        "Merry Christmas, You're Fired",
+        "They Benched a Legend"
+      ],
+      "links": 4,
+      "rights": [
+        "submit-assets-hash-0303\\023\\ban_Crush_Reels__29VBbcVUSs_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\023\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\023\\poster_Bought_for_One_Heir_Wanted_by_Two_.png",
+        "submit-assets-hash-0303\\023\\poster_Merry_Christmas_You_re_Fired_.png",
+        "submit-assets-hash-0303\\023\\poster_They_Benched_a_Legend_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: ban_Crush_Reels__29VBbcVUSs_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "24",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "OVER MY DEAD BODY",
+        "The Reject Is the War God",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 4,
+      "rights": [
+        "submit-assets-hash-0303\\024\\ban_CocoaBerry_Drama_AkcTRgxQeaI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\024\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\024\\poster_OVER_MY_DEAD_BODY_.png",
+        "submit-assets-hash-0303\\024\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\024\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: ban_CocoaBerry_Drama_AkcTRgxQeaI_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "25",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Bone Marrow For His First Love",
+        "The Dragon King's Plus-Size Nanny",
+        "The $100,000,000 Security Guard"
+      ],
+      "links": 3,
+      "rights": [
+        "submit-assets-hash-0303\\025\\ban_DramaFizz_-3iW_t-7ZFM_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\025\\poster_Bone_Marrow_For_His_First_Love_.png",
+        "submit-assets-hash-0303\\025\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\025\\poster_The_100_000_000_Security_Guard_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 4 unique attachment(s)...\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: ban_DramaFizz_-3iW_t-7ZFM_.png\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\nUploaded 4 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "26",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Fiancé Let My Mother Die, So I Canceled the Wedding",
+        "Dumped At 200lbs, I Married The Mafia Boss",
+        "The Lycan King Owes Him Everything",
+        "The Mafia Queen Crashed My Wedding"
+      ],
+      "links": 3,
+      "rights": [
+        "submit-assets-hash-0303\\026\\ban_AdictaAlDrama_6ZIhKG1C4gg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\026\\poster_My_Fianc_Let_My_Mother_Die_So_I_Canceled_the_Wedding_.png",
+        "submit-assets-hash-0303\\026\\poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\026\\poster_The_Lycan_King_Owes_Him_Everything_.png",
+        "submit-assets-hash-0303\\026\\poster_The_Mafia_Queen_Crashed_My_Wedding_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\n  Uploading: poster_My_Fianc_Let_My_Mother_Die_So_I_Canceled_the_Wedding_.png\n  Uploading: poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png\n  Uploading: ban_AdictaAlDrama_6ZIhKG1C4gg_.png\n  Uploading: poster_The_Lycan_King_Owes_Him_Everything_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "27",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "Bone Marrow For His First Love",
+        "OVER MY DEAD BODY",
+        "The Dragon King's Plus-Size Nanny"
+      ],
+      "links": 3,
+      "rights": [
+        "submit-assets-hash-0303\\027\\ban_HappyNest_Drama_JeXak01UzW4_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\027\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\027\\poster_Bone_Marrow_For_His_First_Love_.png",
+        "submit-assets-hash-0303\\027\\poster_OVER_MY_DEAD_BODY_.png",
+        "submit-assets-hash-0303\\027\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: ban_HappyNest_Drama_JeXak01UzW4_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "28",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "They Benched a Legend",
+        "The Dragon King's Plus-Size Nanny",
+        "Merry Christmas, You're Fired"
+      ],
+      "links": 3,
+      "rights": [
+        "submit-assets-hash-0303\\028\\ban_CozyLeaf_Drama_rDwyNVFOjdE_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\028\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\028\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\028\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\028\\poster_Merry_Christmas_You_re_Fired_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: ban_CozyLeaf_Drama_rDwyNVFOjdE_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "29",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Reborn to Choose the Rogue King",
+        "He Betrayed Me in Court to Win a Game",
+        "For 30 Years, My In-Laws Mocked Me in Greek",
+        "30 Christmases from the North Pole, the Claus Brothers Want Me Back"
+      ],
+      "links": 3,
+      "rights": [
+        "submit-assets-hash-0303\\029\\ban_DramaSpillish_u6I7uqTDr-8_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\029\\poster_Reborn_to_Choose_the_Rogue_King_.png",
+        "submit-assets-hash-0303\\029\\poster_He_Betrayed_Me_in_Court_to_Win_a_Game_.png",
+        "submit-assets-hash-0303\\029\\poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png",
+        "submit-assets-hash-0303\\029\\poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png\n  Uploading: poster_Reborn_to_Choose_the_Rogue_King_.png\n  Uploading: ban_DramaSpillish_u6I7uqTDr-8_.png\n  Uploading: poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png\n  Uploading: poster_He_Betrayed_Me_in_Court_to_Win_a_Game_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "30",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Chosen Beggar Last Blood of the North",
+        "The Daughter They Abandoned Is Now Their Only Hope",
+        "The Chosen Beggar: Last Blood of the North",
+        "The Dragon King's Plus-Size Nanny"
+      ],
+      "links": 3,
+      "rights": [
+        "submit-assets-hash-0303\\030\\ban_EverVerse_XXt238TdpAM_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\030\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\030\\poster_The_Daughter_They_Abandoned_Is_Now_Their_Only_Hope_.png",
+        "submit-assets-hash-0303\\030\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 4 unique attachment(s)...\n  Uploading: ban_EverVerse_XXt238TdpAM_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_The_Daughter_They_Abandoned_Is_Now_Their_Only_Hope_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\nUploaded 4 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "31",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Reject Is the War God",
+        "Eclipse Cage: The Dragon Tyrant’s Sacrificial Servant",
+        "Dumped At 200lbs, I Married The Mafia Boss",
+        "Move Aside, I'm the Elven Queen"
+      ],
+      "links": 3,
+      "rights": [
+        "submit-assets-hash-0303\\031\\ban_CozyBox_Drama_d1eybSTzPGM_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\031\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\031\\poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png",
+        "submit-assets-hash-0303\\031\\poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\031\\poster_Move_Aside_I_m_the_Elven_Queen_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_CozyBox_Drama_d1eybSTzPGM_.png\n  Uploading: poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png\n  Uploading: poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png\n  Uploading: poster_Move_Aside_I_m_the_Elven_Queen_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "32",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Reject Is the War God",
+        "OVER MY DEAD BODY",
+        "They Benched a Legend",
+        "The Chosen Beggar: Last Blood of the North"
+      ],
+      "links": 3,
+      "rights": [
+        "submit-assets-hash-0303\\032\\ban_CozyLeaf_Drama_FjyK-IVwjX4_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\032\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\032\\poster_OVER_MY_DEAD_BODY_.png",
+        "submit-assets-hash-0303\\032\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\032\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: ban_CozyLeaf_Drama_FjyK-IVwjX4_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_They_Benched_a_Legend_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "33",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Before We Break One Last Shot",
+        "I Killed Cupid, How Will I Find Love?",
+        "They Benched a Legend",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\033\\ban_Drama_Vela_Uwsn2cqL3yM_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\033\\poster_Before_We_Break_One_Last_Shot_.png",
+        "submit-assets-hash-0303\\033\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png",
+        "submit-assets-hash-0303\\033\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\033\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_Drama_Vela_Uwsn2cqL3yM_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_They_Benched_a_Legend_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "34",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Bone Marrow For His First Love",
+        "The $100,000,000 Security Guard",
+        "The Dragon King's Plus-Size Nanny",
+        "Married to My Triplets' Alpha Dad"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\034\\ban_MangoTree_Drama_cvsTdS1LCr0_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\034\\poster_Bone_Marrow_For_His_First_Love_.png",
+        "submit-assets-hash-0303\\034\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\034\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\034\\poster_Married_to_My_Triplets_Alpha_Dad_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Married_to_My_Triplets_Alpha_Dad_.png\n  Uploading: ban_MangoTree_Drama_cvsTdS1LCr0_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "35",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Claimed by the Ruthless Mafia Boss",
+        "30 Christmases from the North Pole, the Claus Brothers Want Me Back",
+        "Oath of the Dragon God",
+        "Mommy, Wolfless Daddy Is Really the King"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\035\\ban_Summer_Theater_fsQ8Np4o3JI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\035\\poster_Claimed_by_the_Ruthless_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\035\\poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png",
+        "submit-assets-hash-0303\\035\\poster_Oath_of_the_Dragon_God_.png",
+        "submit-assets-hash-0303\\035\\poster_Mommy_Wolfless_Daddy_Is_Really_the_King_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Mommy_Wolfless_Daddy_Is_Really_the_King_.png\n  Uploading: poster_Claimed_by_the_Ruthless_Mafia_Boss_.png\n  Uploading: ban_Summer_Theater_fsQ8Np4o3JI_.png\n  Uploading: poster_Oath_of_the_Dragon_God_.png\n  Uploading: poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "36",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Claimed by the Ruthless Mafia Boss",
+        "Married to My Triplets' Alpha Dad",
+        "Don't Mess with the Big Guy, He's a Basketball Legend",
+        "Quads, Mafia Divorce ——I Took the Money and Ran"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\036\\ban_SparkShot_Series_QuPvdEo7boI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\036\\poster_Claimed_by_the_Ruthless_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\036\\poster_Married_to_My_Triplets_Alpha_Dad_.png",
+        "submit-assets-hash-0303\\036\\poster_Don_t_Mess_with_the_Big_Guy_He_s_a_Basketball_Legend_.png",
+        "submit-assets-hash-0303\\036\\poster_Quads_Mafia_Divorce_I_Took_the_Money_and_Ran_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Quads_Mafia_Divorce_I_Took_the_Money_and_Ran_.png\n  Uploading: poster_Don_t_Mess_with_the_Big_Guy_He_s_a_Basketball_Legend_.png\n  Uploading: ban_SparkShot_Series_QuPvdEo7boI_.png\n  Uploading: poster_Claimed_by_the_Ruthless_Mafia_Boss_.png\n  Uploading: poster_Married_to_My_Triplets_Alpha_Dad_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "38",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Done Being His Secret Girlfriend",
+        "My Husband Didn't Know I Could Hear",
+        "The Reject Is the War God",
+        "OVER MY DEAD BODY"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\038\\ban_PerlasDram_ticas__cjwn7Cn1Tg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\038\\poster_Done_Being_His_Secret_Girlfriend_.png",
+        "submit-assets-hash-0303\\038\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\038\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\038\\poster_OVER_MY_DEAD_BODY_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_Done_Being_His_Secret_Girlfriend_.png\n  Uploading: ban_PerlasDram_ticas__cjwn7Cn1Tg_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "39",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Fallen Fairy Finds Dragon King Mate",
+        "Dumped At 200lbs, I Married The Mafia Boss",
+        "The Lycan King Owes Him Everything",
+        "The Mafia Queen Crashed My Wedding"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\039\\ban_AdictaAlDrama_DYW_AkQOuFc_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\039\\poster_Fallen_Fairy_Finds_Dragon_King_Mate_.png",
+        "submit-assets-hash-0303\\039\\poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\039\\poster_The_Lycan_King_Owes_Him_Everything_.png",
+        "submit-assets-hash-0303\\039\\poster_The_Mafia_Queen_Crashed_My_Wedding_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_AdictaAlDrama_DYW_AkQOuFc_.png\n  Uploading: poster_The_Lycan_King_Owes_Him_Everything_.png\n  Uploading: poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\n  Uploading: poster_Fallen_Fairy_Finds_Dragon_King_Mate_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "40",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Ghost Arrow: No Mercy",
+        "Dumped At 200lbs, I Married The Mafia Boss",
+        "The Lycan King Owes Him Everything",
+        "The Mafia Queen Crashed My Wedding"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\040\\ban_AdictaAlDrama_yJlKhgmmR5Q_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\040\\poster_Ghost_Arrow_No_Mercy_.png",
+        "submit-assets-hash-0303\\040\\poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\040\\poster_The_Lycan_King_Owes_Him_Everything_.png",
+        "submit-assets-hash-0303\\040\\poster_The_Mafia_Queen_Crashed_My_Wedding_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\n  Uploading: poster_Ghost_Arrow_No_Mercy_.png\n  Uploading: ban_AdictaAlDrama_yJlKhgmmR5Q_.png\n  Uploading: poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png\n  Uploading: poster_The_Lycan_King_Owes_Him_Everything_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "41",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "I Killed Cupid, How Will I Find Love?",
+        "Before We Break One Last Shot",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "The $100,000,000 Security Guard"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\041\\ban_DramaFizz_EPmmHC3ntv4_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\041\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png",
+        "submit-assets-hash-0303\\041\\poster_Before_We_Break_One_Last_Shot_.png",
+        "submit-assets-hash-0303\\041\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\041\\poster_The_100_000_000_Security_Guard_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: ban_DramaFizz_EPmmHC3ntv4_.png\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "42",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "I Killed Cupid, How Will I Find Love?",
+        "Merry Christmas, You're Fired",
+        "Bought for One Heir, Wanted by Two",
+        "OVER MY DEAD BODY"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\042\\ban_EchoesOfLoveHQ_QHzrBBIVa5E_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\042\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png",
+        "submit-assets-hash-0303\\042\\poster_Merry_Christmas_You_re_Fired_.png",
+        "submit-assets-hash-0303\\042\\poster_Bought_for_One_Heir_Wanted_by_Two_.png",
+        "submit-assets-hash-0303\\042\\poster_OVER_MY_DEAD_BODY_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: ban_EchoesOfLoveHQ_QHzrBBIVa5E_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "43",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "I Loved You Nine Times"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\043\\ban_DreamNest_Drama_jfNLndVfgrc_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\043\\poster_I_Loved_You_Nine_Times_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 2 unique attachment(s)...\n  Uploading: poster_I_Loved_You_Nine_Times_.png\n  Uploading: ban_DreamNest_Drama_jfNLndVfgrc_.png\nUploaded 2 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "44",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Merry Christmas, You're Fired",
+        "The Chosen Beggar: Last Blood of the North",
+        "Before We Break One Last Shot",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\044\\ban_BingeLoveTV_WDiziS-ZOP4_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\044\\poster_Merry_Christmas_You_re_Fired_.png",
+        "submit-assets-hash-0303\\044\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\044\\poster_Before_We_Break_One_Last_Shot_.png",
+        "submit-assets-hash-0303\\044\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_BingeLoveTV_WDiziS-ZOP4_.png\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "45",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "The $100,000,000 Security Guard",
+        "The Dragon King's Plus-Size Nanny",
+        "OVER MY DEAD BODY"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\045\\ban_Crush_Reels_5ui69Q9ZyAw_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\045\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\045\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\045\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\045\\poster_OVER_MY_DEAD_BODY_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: ban_Crush_Reels_5ui69Q9ZyAw_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "46",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "The Chosen Beggar Last Blood of the North",
+        "The Reject Is the War God",
+        "Bought for One Heir, Wanted by Two"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\046\\ban_Heart_Skip_Central_I9rfXxLjH9w_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\046\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\046\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\046\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\046\\poster_Bought_for_One_Heir_Wanted_by_Two_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: ban_Heart_Skip_Central_I9rfXxLjH9w_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "47",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "The Chosen Beggar Last Blood of the North",
+        "The Reject Is the War God",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\047\\ban_BerryMoon_Drama_u3tWDsPI10g_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\047\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\047\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\047\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\047\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: ban_BerryMoon_Drama_u3tWDsPI10g_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "48",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "They Benched a Legend",
+        "The Dragon King's Plus-Size Nanny",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\048\\ban_Love_Bites_DQ7FH-rCbGI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\048\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\048\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\048\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\048\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: ban_Love_Bites_DQ7FH-rCbGI_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "50",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Reborn to Choose the Rogue King",
+        "For 30 Years, My In-Laws Mocked Me in Greek",
+        "30 Christmases from the North Pole, the Claus Brothers Want Me Back",
+        "They Bet on My Baby, But I Control the Truth"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\050\\ban_RiotRise_Stories_01qZ8PthcWg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\050\\poster_Reborn_to_Choose_the_Rogue_King_.png",
+        "submit-assets-hash-0303\\050\\poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png",
+        "submit-assets-hash-0303\\050\\poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png",
+        "submit-assets-hash-0303\\050\\poster_They_Bet_on_My_Baby_But_I_Control_the_Truth_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_RiotRise_Stories_01qZ8PthcWg_.png\n  Uploading: poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png\n  Uploading: poster_Reborn_to_Choose_the_Rogue_King_.png\n  Uploading: poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png\n  Uploading: poster_They_Bet_on_My_Baby_But_I_Control_the_Truth_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "51",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Reborn to Choose the Rogue King",
+        "He Betrayed Me in Court to Win a Game",
+        "For 30 Years, My In-Laws Mocked Me in Greek",
+        "They Bet on My Baby, But I Control the Truth"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\051\\ban_Viralverse_Studios_XvLJezgqmxU_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\051\\poster_Reborn_to_Choose_the_Rogue_King_.png",
+        "submit-assets-hash-0303\\051\\poster_He_Betrayed_Me_in_Court_to_Win_a_Game_.png",
+        "submit-assets-hash-0303\\051\\poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png",
+        "submit-assets-hash-0303\\051\\poster_They_Bet_on_My_Baby_But_I_Control_the_Truth_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_to_Choose_the_Rogue_King_.png\n  Uploading: poster_They_Bet_on_My_Baby_But_I_Control_the_Truth_.png\n  Uploading: poster_He_Betrayed_Me_in_Court_to_Win_a_Game_.png\n  Uploading: poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png\n  Uploading: ban_Viralverse_Studios_XvLJezgqmxU_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "52",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "My Husband Didn't Know I Could Hear",
+        "The Reject Is the War God",
+        "Merry Christmas, You're Fired"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\052\\ban_EverDrama_-TM3uZaZ0_U_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\052\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\052\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\052\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\052\\poster_Merry_Christmas_You_re_Fired_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: ban_EverDrama_-TM3uZaZ0_U_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "53",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The $100,000,000 Security Guard",
+        "The Dragon King's Plus-Size Nanny",
+        "Bone Marrow For His First Love",
+        "They Benched a Legend"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\053\\ban_Minute_Meld_Gfc6-wDSmos_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\053\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\053\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\053\\poster_Bone_Marrow_For_His_First_Love_.png",
+        "submit-assets-hash-0303\\053\\poster_They_Benched_a_Legend_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_Minute_Meld_Gfc6-wDSmos_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "54",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The $100,000,000 Security Guard",
+        "The Dragon King's Plus-Size Nanny",
+        "They Benched a Legend",
+        "Bought for One Heir, Wanted by Two"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\054\\ban_Heartbeat_Moment_Theater_h4RxN268t-M_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\054\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\054\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\054\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\054\\poster_Bought_for_One_Heir_Wanted_by_Two_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: ban_Heartbeat_Moment_Theater_h4RxN268t-M_.png\n  Uploading: poster_They_Benched_a_Legend_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "55",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "Merry Christmas, You're Fired",
+        "They Benched a Legend",
+        "Bone Marrow For His First Love"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\055\\ban_HappyNest_Drama_7Kx1qgdeXK8_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\055\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\055\\poster_Merry_Christmas_You_re_Fired_.png",
+        "submit-assets-hash-0303\\055\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\055\\poster_Bone_Marrow_For_His_First_Love_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: ban_HappyNest_Drama_7Kx1qgdeXK8_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: poster_They_Benched_a_Legend_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "56",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "The Chosen Beggar Last Blood of the North",
+        "The Reject Is the War God"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\056\\ban_Heart_Skip_Central_YGBJUox48Zo_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\056\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\056\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\056\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\056\\poster_The_Reject_Is_the_War_God_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: ban_Heart_Skip_Central_YGBJUox48Zo_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "57",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Wolfless Luna: Mated to the Alpha King",
+        "Dumped At 200lbs, I Married The Mafia Boss",
+        "The Mafia Queen Crashed My Wedding",
+        "30 Christmases from the North Pole, the Claus Brothers Want Me Back"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\057\\ban_BingeBloom_TV_fz8kINWH3mI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\057\\poster_The_Wolfless_Luna_Mated_to_the_Alpha_King_.png",
+        "submit-assets-hash-0303\\057\\poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\057\\poster_The_Mafia_Queen_Crashed_My_Wedding_.png",
+        "submit-assets-hash-0303\\057\\poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_BingeBloom_TV_fz8kINWH3mI_.png\n  Uploading: poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png\n  Uploading: poster_The_Wolfless_Luna_Mated_to_the_Alpha_King_.png\n  Uploading: poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "58",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "إله الأسود يطلق العنان لوحشيته",
+        "عودة الابن الخارق لعائلة أنبريكابل",
+        "شقيقي، المارشال الأسطوري",
+        "عروس الأفعى الفضية(مدبلج)"
+      ],
+      "links": 2,
+      "rights": [
+        "submit-assets-hash-0303\\058\\ban_CocoaBerry_Drama_pbQ_ZtR9Mq8_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\058\\poster_file_.png",
+        "submit-assets-hash-0303\\058\\poster_file_02_.png",
+        "submit-assets-hash-0303\\058\\poster_file_03_.png",
+        "submit-assets-hash-0303\\058\\poster_file_04_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_file_04_.png\n  Uploading: poster_file_.png\n  Uploading: ban_CocoaBerry_Drama_pbQ_ZtR9Mq8_.png\n  Uploading: poster_file_03_.png\n  Uploading: poster_file_02_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "59",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Bought for One Heir, Wanted by Two",
+        "Claimed by the Merman I Saved",
+        "The Chosen Beggar Last Blood of the North",
+        "The Dragon King's Plus-Size Nanny"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\059\\ban_Soleil_Stage_DR8RRVTcHZI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\059\\poster_Bought_for_One_Heir_Wanted_by_Two_.png",
+        "submit-assets-hash-0303\\059\\poster_Claimed_by_the_Merman_I_Saved_.png",
+        "submit-assets-hash-0303\\059\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\059\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Claimed_by_the_Merman_I_Saved_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: ban_Soleil_Stage_DR8RRVTcHZI_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "60",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Claimed by the Ruthless Mafia Boss",
+        "30 Christmases from the North Pole, the Claus Brothers Want Me Back",
+        "The $100,000,000 Security Guard",
+        "Quads, Mafia Divorce ——I Took the Money and Ran"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\060\\ban_Soleil_Stage_cSM3G9fLXdw_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\060\\poster_Claimed_by_the_Ruthless_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\060\\poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png",
+        "submit-assets-hash-0303\\060\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\060\\poster_Quads_Mafia_Divorce_I_Took_the_Money_and_Ran_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Quads_Mafia_Divorce_I_Took_the_Money_and_Ran_.png\n  Uploading: poster_Claimed_by_the_Ruthless_Mafia_Boss_.png\n  Uploading: ban_Soleil_Stage_cSM3G9fLXdw_.png\n  Uploading: poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "62",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Excalibur Came From My Bathtub",
+        "Claimed by the Ruthless Mafia Boss",
+        "My Wolfless Husband Is the Wolf God",
+        "Eclipse Cage: The Dragon Tyrant’s Sacrificial Servant"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\062\\ban_U_Drama_3keCvjKe4ps_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\062\\poster_Excalibur_Came_From_My_Bathtub_.png",
+        "submit-assets-hash-0303\\062\\poster_Claimed_by_the_Ruthless_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\062\\poster_My_Wolfless_Husband_Is_the_Wolf_God_.png",
+        "submit-assets-hash-0303\\062\\poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_U_Drama_3keCvjKe4ps_.png\n  Uploading: poster_Claimed_by_the_Ruthless_Mafia_Boss_.png\n  Uploading: poster_Excalibur_Came_From_My_Bathtub_.png\n  Uploading: poster_My_Wolfless_Husband_Is_the_Wolf_God_.png\n  Uploading: poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "63",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Excalibur Came From My Bathtub",
+        "The Hidden Don Returns For His Sister",
+        "Claimed by the Ruthless Mafia Boss",
+        "My Wolfless Husband Is the Wolf God"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\063\\ban_TeaLoop_IZ5B9H08dCI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\063\\poster_Excalibur_Came_From_My_Bathtub_.png",
+        "submit-assets-hash-0303\\063\\poster_The_Hidden_Don_Returns_For_His_Sister_.png",
+        "submit-assets-hash-0303\\063\\poster_Claimed_by_the_Ruthless_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\063\\poster_My_Wolfless_Husband_Is_the_Wolf_God_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Hidden_Don_Returns_For_His_Sister_.png\n  Uploading: poster_Excalibur_Came_From_My_Bathtub_.png\n  Uploading: poster_Claimed_by_the_Ruthless_Mafia_Boss_.png\n  Uploading: poster_My_Wolfless_Husband_Is_the_Wolf_God_.png\n  Uploading: ban_TeaLoop_IZ5B9H08dCI_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "64",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "I Killed Cupid, How Will I Find Love?",
+        "Before We Break One Last Shot",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "OVER MY DEAD BODY"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\064\\ban_EverVerse_Qsa8KTGxDFA_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\064\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png",
+        "submit-assets-hash-0303\\064\\poster_Before_We_Break_One_Last_Shot_.png",
+        "submit-assets-hash-0303\\064\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\064\\poster_OVER_MY_DEAD_BODY_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: ban_EverVerse_Qsa8KTGxDFA_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "65",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "I Killed Cupid, How Will I Find Love?",
+        "Bought for One Heir, Wanted by Two",
+        "They Benched a Legend",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\065\\ban_BingeBloom_TV_1gig_tJheZ0_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\065\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png",
+        "submit-assets-hash-0303\\065\\poster_Bought_for_One_Heir_Wanted_by_Two_.png",
+        "submit-assets-hash-0303\\065\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\065\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: ban_BingeBloom_TV_1gig_tJheZ0_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "67",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Merry Christmas, You're Fired",
+        "Eclipse Cage: The Dragon Tyrant’s Sacrificial Servant",
+        "Dumped At 200lbs, I Married The Mafia Boss",
+        "Move Aside, I'm the Elven Queen"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\067\\ban_LittleJoy_Drama_MNPkG6B2ACQ_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\067\\poster_Merry_Christmas_You_re_Fired_.png",
+        "submit-assets-hash-0303\\067\\poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png",
+        "submit-assets-hash-0303\\067\\poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png",
+        "submit-assets-hash-0303\\067\\poster_Move_Aside_I_m_the_Elven_Queen_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Move_Aside_I_m_the_Elven_Queen_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_LittleJoy_Drama_MNPkG6B2ACQ_.png\n  Uploading: poster_Dumped_At_200lbs_I_Married_The_Mafia_Boss_.png\n  Uploading: poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "68",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Merry Christmas, You're Fired",
+        "The Reject Is the War God",
+        "The Chosen Beggar: Last Blood of the North",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\068\\ban_PeachCloud_Drama_C_xd9DcYGuo_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\068\\poster_Merry_Christmas_You_re_Fired_.png",
+        "submit-assets-hash-0303\\068\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\068\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\068\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_PeachCloud_Drama_C_xd9DcYGuo_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "69",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Move Aside, I'm the Elven Queen",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "They Benched a Legend",
+        "OVER MY DEAD BODY"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\069\\ban_TeaLoop__tgYLDOpc8o_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\069\\poster_Move_Aside_I_m_the_Elven_Queen_.png",
+        "submit-assets-hash-0303\\069\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\069\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\069\\poster_OVER_MY_DEAD_BODY_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_TeaLoop__tgYLDOpc8o_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_Move_Aside_I_m_the_Elven_Queen_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "71",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "Ghost Arrow: No Mercy",
+        "Fallen Fairy Finds Dragon King Mate",
+        "The Wolfless Luna: Mated to the Alpha King"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\071\\ban_CozyMoon_Drama_VFmtPh7plfE_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\071\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\071\\poster_Ghost_Arrow_No_Mercy_.png",
+        "submit-assets-hash-0303\\071\\poster_Fallen_Fairy_Finds_Dragon_King_Mate_.png",
+        "submit-assets-hash-0303\\071\\poster_The_Wolfless_Luna_Mated_to_the_Alpha_King_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_CozyMoon_Drama_VFmtPh7plfE_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: poster_Ghost_Arrow_No_Mercy_.png\n  Uploading: poster_Fallen_Fairy_Finds_Dragon_King_Mate_.png\n  Uploading: poster_The_Wolfless_Luna_Mated_to_the_Alpha_King_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "72",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "The Chosen Beggar Last Blood of the North",
+        "The Dragon King's Plus-Size Nanny",
+        "The $100,000,000 Security Guard"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\072\\ban_Novoland_Shorts_BSTIIzXx3yg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\072\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\072\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\072\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\072\\poster_The_100_000_000_Security_Guard_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: ban_Novoland_Shorts_BSTIIzXx3yg_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "73",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "The Dragon King's Plus-Size Nanny",
+        "Bone Marrow For His First Love",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\073\\ban_BingeLoveTV_7xCuKU-YKyg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\073\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\073\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\073\\poster_Bone_Marrow_For_His_First_Love_.png",
+        "submit-assets-hash-0303\\073\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: ban_BingeLoveTV_7xCuKU-YKyg_.png\n  Uploading: poster_Bone_Marrow_For_His_First_Love_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "74",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Husband Didn't Know I Could Hear",
+        "The Dragon King's Plus-Size Nanny",
+        "The Chosen Beggar Last Blood of the North",
+        "Merry Christmas, You're Fired"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\074\\ban_Soleil_Stage_G-1tba50lso_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\074\\poster_My_Husband_Didn_t_Know_I_Could_Hear_.png",
+        "submit-assets-hash-0303\\074\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\074\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\074\\poster_Merry_Christmas_You_re_Fired_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_Soleil_Stage_G-1tba50lso_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_My_Husband_Didn_t_Know_I_Could_Hear_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "75",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "My Wolfless Husband Is the Wolf God",
+        "Eclipse Cage: The Dragon Tyrant’s Sacrificial Servant",
+        "The Mafia Queen Crashed My Wedding",
+        "Excalibur Came From My Bathtub"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\075\\ban_LittleJoy_Drama_BNQ5o8J8nk0_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\075\\poster_My_Wolfless_Husband_Is_the_Wolf_God_.png",
+        "submit-assets-hash-0303\\075\\poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png",
+        "submit-assets-hash-0303\\075\\poster_The_Mafia_Queen_Crashed_My_Wedding_.png",
+        "submit-assets-hash-0303\\075\\poster_Excalibur_Came_From_My_Bathtub_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Eclipse_Cage_The_Dragon_Tyrant_s_Sacrificial_Servant_.png\n  Uploading: ban_LittleJoy_Drama_BNQ5o8J8nk0_.png\n  Uploading: poster_Excalibur_Came_From_My_Bathtub_.png\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\n  Uploading: poster_My_Wolfless_Husband_Is_the_Wolf_God_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "76",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "OVER MY DEAD BODY",
+        "I Killed Cupid, How Will I Find Love?",
+        "Bought for One Heir, Wanted by Two",
+        "The Reject Is the War God"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\076\\ban_StoryRush_Drama_2T3ndwtpxeg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\076\\poster_OVER_MY_DEAD_BODY_.png",
+        "submit-assets-hash-0303\\076\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png",
+        "submit-assets-hash-0303\\076\\poster_Bought_for_One_Heir_Wanted_by_Two_.png",
+        "submit-assets-hash-0303\\076\\poster_The_Reject_Is_the_War_God_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: ban_StoryRush_Drama_2T3ndwtpxeg_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "77",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "OVER MY DEAD BODY",
+        "The Dragon King's Plus-Size Nanny",
+        "They Benched a Legend",
+        "Merry Christmas, You're Fired"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\077\\ban_U_Drama_-XK096-8vf4_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\077\\poster_OVER_MY_DEAD_BODY_.png",
+        "submit-assets-hash-0303\\077\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\077\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\077\\poster_Merry_Christmas_You_re_Fired_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: ban_U_Drama_-XK096-8vf4_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "78",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "OVER MY DEAD BODY",
+        "The Reject Is the War God",
+        "The Chosen Beggar: Last Blood of the North",
+        "Merry Christmas, You're Fired"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\078\\ban_AmberCloud_Drama_hTFrGT5iRhk_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\078\\poster_OVER_MY_DEAD_BODY_.png",
+        "submit-assets-hash-0303\\078\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\078\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\078\\poster_Merry_Christmas_You_re_Fired_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: ban_AmberCloud_Drama_hTFrGT5iRhk_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "79",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Reborn to Choose the Rogue King",
+        "Done Being His Secret Girlfriend",
+        "30 Christmases from the North Pole, the Claus Brothers Want Me Back",
+        "He Betrayed Me in Court to Win a Game"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\079\\ban_CocoaMoon_Drama_XFySfz5AUlo_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\079\\poster_Reborn_to_Choose_the_Rogue_King_.png",
+        "submit-assets-hash-0303\\079\\poster_Done_Being_His_Secret_Girlfriend_.png",
+        "submit-assets-hash-0303\\079\\poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png",
+        "submit-assets-hash-0303\\079\\poster_He_Betrayed_Me_in_Court_to_Win_a_Game_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_He_Betrayed_Me_in_Court_to_Win_a_Game_.png\n  Uploading: poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png\n  Uploading: ban_CocoaMoon_Drama_XFySfz5AUlo_.png\n  Uploading: poster_Done_Being_His_Secret_Girlfriend_.png\n  Uploading: poster_Reborn_to_Choose_the_Rogue_King_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "80",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Reborn to Choose the Rogue King",
+        "Done Being His Secret Girlfriend",
+        "The $100,000,000 Security Guard",
+        "My Bully Is Losing Control—Over Me"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\080\\ban_Soleil_Stage_oiFuzfHrh8Y_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\080\\poster_Reborn_to_Choose_the_Rogue_King_.png",
+        "submit-assets-hash-0303\\080\\poster_Done_Being_His_Secret_Girlfriend_.png",
+        "submit-assets-hash-0303\\080\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\080\\poster_My_Bully_Is_Losing_Control_Over_Me_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_Soleil_Stage_oiFuzfHrh8Y_.png\n  Uploading: poster_My_Bully_Is_Losing_Control_Over_Me_.png\n  Uploading: poster_Reborn_to_Choose_the_Rogue_King_.png\n  Uploading: poster_Done_Being_His_Secret_Girlfriend_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "81",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "Reborn to Choose the Rogue King",
+        "For 30 Years, My In-Laws Mocked Me in Greek",
+        "30 Christmases from the North Pole, the Claus Brothers Want Me Back",
+        "Done Being His Secret Girlfriend"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\081\\ban_HV20iNvGitU_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\081\\poster_Reborn_to_Choose_the_Rogue_King_.png",
+        "submit-assets-hash-0303\\081\\poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png",
+        "submit-assets-hash-0303\\081\\poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png",
+        "submit-assets-hash-0303\\081\\poster_Done_Being_His_Secret_Girlfriend_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Done_Being_His_Secret_Girlfriend_.png\n  Uploading: poster_Reborn_to_Choose_the_Rogue_King_.png\n  Uploading: poster_For_30_Years_My_In-Laws_Mocked_Me_in_Greek_.png\n  Uploading: ban_HV20iNvGitU_.png\n  Uploading: poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "84",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The $100,000,000 Security Guard",
+        "I Killed Cupid, How Will I Find Love?",
+        "Bought for One Heir, Wanted by Two",
+        "The Reject Is the War God"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\084\\ban_MiniRomance_DFkQSgiQzbg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\084\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\084\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png",
+        "submit-assets-hash-0303\\084\\poster_Bought_for_One_Heir_Wanted_by_Two_.png",
+        "submit-assets-hash-0303\\084\\poster_The_Reject_Is_the_War_God_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: ban_MiniRomance_DFkQSgiQzbg_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "85",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The $100,000,000 Security Guard",
+        "I Killed Cupid, How Will I Find Love?",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "Bought for One Heir, Wanted by Two"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\085\\ban_CocoaBerry_Drama_SBCamZsxgsw_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\085\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\085\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png",
+        "submit-assets-hash-0303\\085\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\085\\poster_Bought_for_One_Heir_Wanted_by_Two_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: ban_CocoaBerry_Drama_SBCamZsxgsw_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "86",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The $100,000,000 Security Guard",
+        "The Dragon King's Plus-Size Nanny",
+        "My Bully Is Losing Control—Over Me"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\086\\ban_PerlasDram_ticas_irKUcQhM83U_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\086\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\086\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\086\\poster_My_Bully_Is_Losing_Control_Over_Me_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 4 unique attachment(s)...\n  Uploading: poster_My_Bully_Is_Losing_Control_Over_Me_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\n  Uploading: ban_PerlasDram_ticas_irKUcQhM83U_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\nUploaded 4 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "88",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Alpha Princess Is Gone for Good"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\088\\ban_DreamNest_Drama_skwJ_qqKmYk_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\088\\poster_The_Alpha_Princess_Is_Gone_for_Good_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 2 unique attachment(s)...\n  Uploading: poster_The_Alpha_Princess_Is_Gone_for_Good_.png\n  Uploading: ban_DreamNest_Drama_skwJ_qqKmYk_.png\nUploaded 2 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "89",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Chosen Beggar Last Blood of the North",
+        "The Wolfless Carpenter Rules the World",
+        "Lunar Hunt",
+        "Never Lock Out a Billionaire Heiress Before Christmas"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\089\\ban_CocoLeaf_Drama_3CUhyXwHWig_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\089\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\089\\poster_The_Wolfless_Carpenter_Rules_the_World_.png",
+        "submit-assets-hash-0303\\089\\poster_Lunar_Hunt_.png",
+        "submit-assets-hash-0303\\089\\poster_Never_Lock_Out_a_Billionaire_Heiress_Before_Christmas_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Never_Lock_Out_a_Billionaire_Heiress_Before_Christmas_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_The_Wolfless_Carpenter_Rules_the_World_.png\n  Uploading: poster_Lunar_Hunt_.png\n  Uploading: ban_CocoLeaf_Drama_3CUhyXwHWig_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "90",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Daughter of Creation Awakens Her Sword",
+        "The Wolfless Carpenter Rules the World",
+        "The Bride of the Ice Dragon King",
+        "The Dragon's Bride"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\090\\ban_VelvetLeaf_Drama_n-we94WTWHg_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\090\\poster_The_Daughter_of_Creation_Awakens_Her_Sword_.png",
+        "submit-assets-hash-0303\\090\\poster_The_Wolfless_Carpenter_Rules_the_World_.png",
+        "submit-assets-hash-0303\\090\\poster_The_Bride_of_the_Ice_Dragon_King_.png",
+        "submit-assets-hash-0303\\090\\poster_The_Bride_of_the_Ice_Dragon_King_04_.png",
+        "submit-assets-hash-0303\\090\\poster_The_Dragon_s_Bride_.png",
+        "submit-assets-hash-0303\\090\\poster_The_Dragon_s_Bride_06_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 7 unique attachment(s)...\n  Uploading: poster_The_Dragon_s_Bride_.png\n  Uploading: poster_The_Wolfless_Carpenter_Rules_the_World_.png\n  Uploading: poster_The_Bride_of_the_Ice_Dragon_King_04_.png\n  Uploading: poster_The_Bride_of_the_Ice_Dragon_King_.png\n  Uploading: poster_The_Daughter_of_Creation_Awakens_Her_Sword_.png\n  Uploading: poster_The_Dragon_s_Bride_06_.png\n  Uploading: ban_VelvetLeaf_Drama_n-we94WTWHg_.png\nUploaded 7 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "91",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "Merry Christmas, You're Fired",
+        "The Chosen Beggar Last Blood of the North",
+        "The Reject Is the War God"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\091\\ban_Novoland_Shorts_bgC4aSi7PwA_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\091\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\091\\poster_Merry_Christmas_You_re_Fired_.png",
+        "submit-assets-hash-0303\\091\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\091\\poster_The_Reject_Is_the_War_God_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_Novoland_Shorts_bgC4aSi7PwA_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "92",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "Merry Christmas, You're Fired",
+        "They Benched a Legend"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\092\\ban_PeakDrama_UJglryV5xvc_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\092\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\092\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\092\\poster_Merry_Christmas_You_re_Fired_.png",
+        "submit-assets-hash-0303\\092\\poster_They_Benched_a_Legend_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: ban_PeakDrama_UJglryV5xvc_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "93",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "The Mafia Queen Crashed My Wedding",
+        "Ghost Arrow: No Mercy",
+        "Fallen Fairy Finds Dragon King Mate"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\093\\ban_HeartBeatShorts_auO-mHemdYw_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\093\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\093\\poster_The_Mafia_Queen_Crashed_My_Wedding_.png",
+        "submit-assets-hash-0303\\093\\poster_Ghost_Arrow_No_Mercy_.png",
+        "submit-assets-hash-0303\\093\\poster_Fallen_Fairy_Finds_Dragon_King_Mate_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Fallen_Fairy_Finds_Dragon_King_Mate_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\n  Uploading: ban_HeartBeatShorts_auO-mHemdYw_.png\n  Uploading: poster_Ghost_Arrow_No_Mercy_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "94",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Dragon King's Plus-Size Nanny",
+        "They Benched a Legend",
+        "Bought for One Heir, Wanted by Two"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\094\\ban_DramaZen_Latino_GRTjUMUySPc_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\094\\poster_The_Dragon_King_s_Plus-Size_Nanny_.png",
+        "submit-assets-hash-0303\\094\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\094\\poster_Bought_for_One_Heir_Wanted_by_Two_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 4 unique attachment(s)...\n  Uploading: ban_DramaZen_Latino_GRTjUMUySPc_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_The_Dragon_King_s_Plus-Size_Nanny_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\nUploaded 4 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "95",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Hidden Don Returns For His Sister",
+        "Before We Break One Last Shot",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "Bought for One Heir, Wanted by Two"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\095\\ban_LunaBean_Drama_nNiuqZwN59w_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\095\\poster_The_Hidden_Don_Returns_For_His_Sister_.png",
+        "submit-assets-hash-0303\\095\\poster_Before_We_Break_One_Last_Shot_.png",
+        "submit-assets-hash-0303\\095\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\095\\poster_Bought_for_One_Heir_Wanted_by_Two_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Hidden_Don_Returns_For_His_Sister_.png\n  Uploading: ban_LunaBean_Drama_nNiuqZwN59w_.png\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "96",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Hidden Don Returns For His Sister",
+        "Excalibur Came From My Bathtub",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "Bought for One Heir, Wanted by Two"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\096\\ban_U_Drama_REYHIWp1sk8_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\096\\poster_The_Hidden_Don_Returns_For_His_Sister_.png",
+        "submit-assets-hash-0303\\096\\poster_Excalibur_Came_From_My_Bathtub_.png",
+        "submit-assets-hash-0303\\096\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\096\\poster_Bought_for_One_Heir_Wanted_by_Two_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: poster_The_Hidden_Don_Returns_For_His_Sister_.png\n  Uploading: ban_U_Drama_REYHIWp1sk8_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_Excalibur_Came_From_My_Bathtub_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "97",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Hidden Don Returns For His Sister",
+        "Move Aside, I'm the Elven Queen",
+        "Before We Break One Last Shot",
+        "Merry Christmas, You're Fired"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\097\\ban_PerlasDram_ticas_aPjuqdzS35k_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\097\\poster_The_Hidden_Don_Returns_For_His_Sister_.png",
+        "submit-assets-hash-0303\\097\\poster_Move_Aside_I_m_the_Elven_Queen_.png",
+        "submit-assets-hash-0303\\097\\poster_Before_We_Break_One_Last_Shot_.png",
+        "submit-assets-hash-0303\\097\\poster_Merry_Christmas_You_re_Fired_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\n  Uploading: poster_The_Hidden_Don_Returns_For_His_Sister_.png\n  Uploading: ban_PerlasDram_ticas_aPjuqdzS35k_.png\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\n  Uploading: poster_Move_Aside_I_m_the_Elven_Queen_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "99",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Hidden Don Returns For His Sister",
+        "Move Aside, I'm the Elven Queen",
+        "They Benched a Legend",
+        "The Reject Is the War God"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\099\\ban_Soleil_Stage_ibgosDbVof4_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\099\\poster_The_Hidden_Don_Returns_For_His_Sister_.png",
+        "submit-assets-hash-0303\\099\\poster_Move_Aside_I_m_the_Elven_Queen_.png",
+        "submit-assets-hash-0303\\099\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\099\\poster_The_Reject_Is_the_War_God_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: ban_Soleil_Stage_ibgosDbVof4_.png\n  Uploading: poster_Move_Aside_I_m_the_Elven_Queen_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_The_Hidden_Don_Returns_For_His_Sister_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "100",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Hidden Don Returns For His Sister",
+        "They Benched a Legend",
+        "The Reject Is the War God",
+        "The Chosen Beggar: Last Blood of the North"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\100\\ban_CozyLeaf_Drama_U3zhJkUihgI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\100\\poster_The_Hidden_Don_Returns_For_His_Sister_.png",
+        "submit-assets-hash-0303\\100\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\100\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\100\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: poster_The_Hidden_Don_Returns_For_His_Sister_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: ban_CozyLeaf_Drama_U3zhJkUihgI_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "102",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Lycan King Owes Him Everything",
+        "The Mafia Queen Crashed My Wedding",
+        "30 Christmases from the North Pole, the Claus Brothers Want Me Back",
+        "Zero to Dragon King: Return of the Crimson Lord"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\102\\ban_CocoaBerry_Drama_F7jmNr_6eK0_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\102\\poster_The_Lycan_King_Owes_Him_Everything_.png",
+        "submit-assets-hash-0303\\102\\poster_The_Mafia_Queen_Crashed_My_Wedding_.png",
+        "submit-assets-hash-0303\\102\\poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png",
+        "submit-assets-hash-0303\\102\\poster_Zero_to_Dragon_King_Return_of_the_Crimson_Lord_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Zero_to_Dragon_King_Return_of_the_Crimson_Lord_.png\n  Uploading: poster_The_Lycan_King_Owes_Him_Everything_.png\n  Uploading: ban_CocoaBerry_Drama_F7jmNr_6eK0_.png\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\n  Uploading: poster_30_Christmases_from_the_North_Pole_the_Claus_Brothers_Want_Me_Back_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "103",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Reject Is the War God",
+        "Before We Break One Last Shot",
+        "I Killed Cupid, How Will I Find Love?",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\103\\ban_Drama_Vela_eT951HFUW_M_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\103\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\103\\poster_Before_We_Break_One_Last_Shot_.png",
+        "submit-assets-hash-0303\\103\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png",
+        "submit-assets-hash-0303\\103\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: ban_Drama_Vela_eT951HFUW_M_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "104",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Reject Is the War God",
+        "The Chosen Beggar Last Blood of the North",
+        "They Benched a Legend",
+        "My Dry Well Turned Me Into a God"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\104\\ban_BingeBloom_TV_SWn2AJFnlDI_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\104\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\104\\poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png",
+        "submit-assets-hash-0303\\104\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\104\\poster_My_Dry_Well_Turned_Me_Into_a_God_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_My_Dry_Well_Turned_Me_Into_a_God_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_The_Chosen_Beggar_Last_Blood_of_the_North_.png\n  Uploading: ban_BingeBloom_TV_SWn2AJFnlDI_.png\n  Uploading: poster_They_Benched_a_Legend_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "105",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "The Wolfless Luna: Mated to the Alpha King",
+        "The Mafia Queen Crashed My Wedding",
+        "Ghost Arrow: No Mercy",
+        "Fallen Fairy Finds Dragon King Mate"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\105\\ban_Twistora_Drama_1APt4CgZK18_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\105\\poster_The_Wolfless_Luna_Mated_to_the_Alpha_King_.png",
+        "submit-assets-hash-0303\\105\\poster_The_Mafia_Queen_Crashed_My_Wedding_.png",
+        "submit-assets-hash-0303\\105\\poster_Ghost_Arrow_No_Mercy_.png",
+        "submit-assets-hash-0303\\105\\poster_Fallen_Fairy_Finds_Dragon_King_Mate_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: ban_Twistora_Drama_1APt4CgZK18_.png\n  Uploading: poster_The_Mafia_Queen_Crashed_My_Wedding_.png\n  Uploading: poster_The_Wolfless_Luna_Mated_to_the_Alpha_King_.png\n  Uploading: poster_Ghost_Arrow_No_Mercy_.png\n  Uploading: poster_Fallen_Fairy_Finds_Dragon_King_Mate_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "106",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "THERE ARE NO BAD DOGS",
+        "Before We Break One Last Shot",
+        "Merry Christmas, You're Fired",
+        "I Killed Cupid, How Will I Find Love?"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\106\\ban_Summer_Theater_ogTtN7AN5DY_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\106\\poster_THERE_ARE_NO_BAD_DOGS_.png",
+        "submit-assets-hash-0303\\106\\poster_Before_We_Break_One_Last_Shot_.png",
+        "submit-assets-hash-0303\\106\\poster_Merry_Christmas_You_re_Fired_.png",
+        "submit-assets-hash-0303\\106\\poster_I_Killed_Cupid_How_Will_I_Find_Love_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_I_Killed_Cupid_How_Will_I_Find_Love_.png\n  Uploading: poster_THERE_ARE_NO_BAD_DOGS_.png\n  Uploading: ban_Summer_Theater_ogTtN7AN5DY_.png\n  Uploading: poster_Before_We_Break_One_Last_Shot_.png\n  Uploading: poster_Merry_Christmas_You_re_Fired_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "107",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "THERE ARE NO BAD DOGS",
+        "Reborn With My Ex, I Chose the Dragon Heir",
+        "Bought for One Heir, Wanted by Two",
+        "OVER MY DEAD BODY"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\107\\ban_Novoland_Shorts_NjAb7VmJB34_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\107\\poster_THERE_ARE_NO_BAD_DOGS_.png",
+        "submit-assets-hash-0303\\107\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png",
+        "submit-assets-hash-0303\\107\\poster_Bought_for_One_Heir_Wanted_by_Two_.png",
+        "submit-assets-hash-0303\\107\\poster_OVER_MY_DEAD_BODY_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_THERE_ARE_NO_BAD_DOGS_.png\n  Uploading: ban_Novoland_Shorts_NjAb7VmJB34_.png\n  Uploading: poster_OVER_MY_DEAD_BODY_.png\n  Uploading: poster_Bought_for_One_Heir_Wanted_by_Two_.png\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    },
+    {
+      "group": "108",
+      "exit_code": 0,
+      "ok": true,
+      "can_submit_again": true,
+      "titles": [
+        "They Benched a Legend",
+        "The Reject Is the War God",
+        "The $100,000,000 Security Guard",
+        "Reborn With My Ex, I Chose the Dragon Heir"
+      ],
+      "links": 1,
+      "rights": [
+        "submit-assets-hash-0303\\108\\ban_WonderBee_Drama_rnBlEiGMPr0_.png"
+      ],
+      "posters": [
+        "submit-assets-hash-0303\\108\\poster_They_Benched_a_Legend_.png",
+        "submit-assets-hash-0303\\108\\poster_The_Reject_Is_the_War_God_.png",
+        "submit-assets-hash-0303\\108\\poster_The_100_000_000_Security_Guard_.png",
+        "submit-assets-hash-0303\\108\\poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png"
+      ],
+      "response": {
+        "ok": true,
+        "identity": "user",
+        "data": {
+          "can_submit_again": true
+        }
+      },
+      "stderr": "Uploading 5 unique attachment(s)...\n  Uploading: poster_Reborn_With_My_Ex_I_Chose_the_Dragon_Heir_.png\n  Uploading: poster_They_Benched_a_Legend_.png\n  Uploading: ban_WonderBee_Drama_rnBlEiGMPr0_.png\n  Uploading: poster_The_Reject_Is_the_War_God_.png\n  Uploading: poster_The_100_000_000_Security_Guard_.png\nUploaded 5 unique file(s) into 2 field(s)"
+    }
+  ]
+}
