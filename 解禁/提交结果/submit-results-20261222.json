@@ -1,0 +1,38 @@
+[
+ {
+  "vid": "ElWkSLbB4sQ",
+  "title": "婚长地久",
+  "claim": "PRETTY MEDIA（代表PM-JS-001）",
+  "channel": "Destiny's Contract",
+  "comp": "D",
+  "kind": "新",
+  "status": "success",
+  "raw": "{\"can_submit_again\": true}",
+  "retry": 0,
+  "at": "2026-12-22"
+ },
+ {
+  "vid": "csPQBW9LjMY",
+  "title": "乡村小神医（横屏）",
+  "claim": "DramaBox",
+  "channel": "VeerVansh Dastaan",
+  "comp": "D",
+  "kind": "新",
+  "status": "success",
+  "raw": "{\"can_submit_again\": true}",
+  "retry": 0,
+  "at": "2026-12-22"
+ },
+ {
+  "vid": "w1oIvYn4nLg",
+  "title": "渐入佳婚2",
+  "claim": "PRETTY MEDIA（代表PM-JS-001）",
+  "channel": "契約の花嫁",
+  "comp": "D",
+  "kind": "新",
+  "status": "success",
+  "raw": "{\"can_submit_again\": true}",
+  "retry": 0,
+  "at": "2026-12-22"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "vid": "74Wzqneg36k",
+  "title": "我的婆婆我罩着2",
+  "claim": "KK Culture（代表DDWH-CID）",
+  "channel": "कैंडी चाइना",
+  "comp": "B",
+  "kind": "重提",
+  "status": "success",
+  "raw": "{\"can_submit_again\": true}",
+  "retry": 0,
+  "at": "2026-12-22"
+ },
+ {
+  "vid": "8jtN0K2aEJA",
+  "title": "我的婆婆我罩着2",
+  "claim": "KK Culture（代表DDWH-CID）",
+  "channel": "पुनर्जन्म प्रेम",
+  "comp": "C",
+  "kind": "重提",
+  "status": "success",
+  "raw": "{\"can_submit_again\": true}",
+  "retry": 0,
+  "at": "2026-12-22"
+ }
+]
