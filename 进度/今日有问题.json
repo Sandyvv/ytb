@@ -1,18 +1,18 @@
 {
   "date": "2026-12-24",
-  "total": 68,
+  "total": 69,
   "byKind": {
     "已改政策": 15,
     "禁播": 32,
-    "版权问题": 18,
+    "版权问题": 19,
     "黄标": 3
   },
   "byClaim": {
     "仅视频": 29,
-    "仅音乐": 19,
+    "仅音乐": 20,
     "音乐+视频": 2
   },
-  "checkedChannels": 328,
+  "checkedChannels": 329,
   "shots": 31,
   "videos": [
     {
@@ -964,6 +964,20 @@
       "videoId": "vtp-DiEgsUE",
       "title": "एक अनोखी शक्ति से उसने प्राचीन खजानों की हूबहू नकल की—और उसकी किस्मत बदल गई!",
       "link": "https://www.youtube.com/watch?v=vtp-DiEgsUE",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "lsloli111222@gmail.com",
+      "channel": "İnciRüya",
+      "kind": "版权问题",
+      "claimCase": "仅音乐",
+      "drama": "Various Artists；Audio Highs；The BossHoss；Marian Hill；ALDrain, Min Jiyoung",
+      "musicCount": 5,
+      "policy": "",
+      "videoId": "5wVxNM_XXvk",
+      "title": "Dilenci sandıkları adam gizli Ejderha Prensi çıktı; ona inanan kadına taç taktı!",
+      "link": "https://www.youtube.com/watch?v=5wVxNM_XXvk",
       "shot": "",
       "shotPath": ""
     }
