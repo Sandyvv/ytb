@@ -1,31 +1,30 @@
 {
-  "updated": "2026-12-25T00:07:20.413Z",
+  "updated": "2026-12-25T00:35:06.584Z",
   "source": "https://github.com/fhx02/meiri-youxianji",
   "started": "2026-12-24T22:00:02.815Z",
-  "finished": "2026-12-25T00:07:19.846Z",
+  "finished": "2026-12-25T00:35:05.834Z",
   "total": 337,
   "mode": "每天重新拉详细记录，不沿用旧记录。区分音乐和视频，有画面的截图",
-  "retries": 0,
+  "retries": 5,
   "stoppedEarly": false,
   "running": [],
   "count": {
-    "本轮完成": 260,
+    "本轮完成": 289,
     "未开始": 46,
-    "失败": 15,
-    "卡住": 16
+    "卡住": 2
   },
-  "problemVideos": 68,
+  "problemVideos": 98,
   "problemByKind": {
-    "禁播": 27,
-    "已改政策": 11,
-    "版权问题": 29,
+    "禁播": 35,
+    "已改政策": 24,
+    "版权问题": 38,
     "黄标": 1
   },
   "problemByClaim": {
-    "仅视频": 21,
-    "仅音乐": 33,
+    "仅视频": 28,
+    "仅音乐": 43,
     "音乐+视频": 2
   },
-  "checkedChannels": 260,
-  "shots": 23
+  "checkedChannels": 289,
+  "shots": 30
 }
