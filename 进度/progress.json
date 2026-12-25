@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T00:35:06.584Z",
+  "updated": "2026-12-25T01:03:57.163Z",
   "source": "https://github.com/fhx02/meiri-youxianji",
-  "started": "2026-12-24T22:00:02.815Z",
-  "finished": "2026-12-25T00:35:05.834Z",
+  "started": "2026-12-24T22:00:00.000Z",
+  "finished": "2026-12-25T01:03:57.142Z",
   "total": 337,
   "mode": "每天重新拉详细记录，不沿用旧记录。区分音乐和视频，有画面的截图",
-  "retries": 5,
+  "retries": 2,
   "stoppedEarly": false,
   "running": [],
   "count": {
