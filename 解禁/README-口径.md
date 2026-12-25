@@ -8,6 +8,8 @@
 
 本仓库只放结论和记录，不重复存截图。需要看截图时按「截图来源」列去上面两个仓库取。
 
+> **镜像同步（2026-12-24 起）**：本仓库的清单、排除记录、提交结果与每日台账同步到 `Sandyvv/ytb` 的 `解禁/` 目录（该目录另有 `README-口径.md` 副本与 `任务记录.md`）。本仓库仍是主档，每日先在本仓库更新，再复制到 `ytb/解禁/` 并 push。
+
 ## 目录
 
 | 路径 | 说明 |
@@ -45,7 +47,35 @@
 6. 前后缀不同视为同一部剧，提交不带前后缀的版本；标点不同按带标点的提。
 7. 截图必须是「版权主张详细信息」弹窗（有版权主张方、类型、影响范围），概览页不算有效材料。
 
-## 当前批次（2026-12-24，已提交）
+## 当前批次（2026-12-25，已提交）
+
+**数据源已切换**：`fhx02/jinbo-jindu` 停在 12-23（最后提交 `2a4d518`），12-24 起不再更新；每日禁播复查结果改由 `Sandyvv/ytb` 发布（同结构：`进度/今日有问题.csv`、`结果/screenshots/<视频ID>.png`、`进度/频道状态.csv`）。本批起改读 ytb，去重仍比对本仓库历史。`结果/电脑*/表.csv` 在两处都不再每日更新，电脑归属改用 `频道状态.csv` 的邮箱/级别，并用旧表命中补判。
+
+今日 98 条（禁播 35、版权问题 38、已改政策 24、黄标 1）。新增 **13 条**全部提交成功（`ok=true`，无重试），清单 72 → 85 行。
+
+| 电脑 | 视频ID | 剧名（提交用） | 表内原剧名 | 版权主张方 | 频道 |
+| --- | --- | --- | --- | --- | --- |
+| — | `mLxjcj-7tZc` | 我靠婴语满级成婆家团宠 | 我靠婴语满级成婆家团宠-wuli | KK Culture（代表CID-USER） | Chroniques des Maisons Dorées |
+| B | `I4K2iCFMrZE` | 思思相念 | 思思相念-62-HGBQ1020.mp4 | GroundFinder Studio | Tatlı Aşk Dokunuşu |
+| — | `qknq0ZTsD14` | 新婚夜被赐死，火爆医妃她有喜了 | 同左 | XIAOWUBROTHER - 2025 SUB（代表星糖劇場） | Softheart Verse Vignettes |
+| B | `joeO7wajhBE` | 阎王出山 | 阎王出山FULL+JZ | KK Culture（代表JZ-CID） | Urban Hero Film |
+| D | `j-QlX4lgeTU` | Love Survives the Dark（二嫁上上签） | 同左 | YB Media | 云月楚辞 |
+| — | `6DmpDTU9ln0` | 炮灰女主的自救手册 | 炮灰女主的自救手册-LBKZ | KK Culture（代表LBKZ-AIGC-CID） | Spilled Latte Drama |
+| C | `ibOddpYiYtg` | 可恶，怎么到处都是长公主的鱼 | 可恶，怎么到处都是长公主的鱼全集 开启CID | GroundFinder Studio | Her Scarlet Comeback |
+| D | `yXLRIt79_2A` | 不悔相思寄南乔 | 【TQ】不悔相思寄南乔 | CCTV MCN（代表BangkitSangNaga） | Kalp Kraliçesi |
+| D | `wgTOCRoNX2U` | 糟糕！大馋丫头心声藏不住啦 | 糟糕！大馋丫头心声藏不住啦ICD | XIAOWUBROTHER - 2025 SUB（代表星糖劇場） | Хроники Золотых Родов |
+| D | `JTBA4mcB3HM` | 涅槃之战 | 【好有本领】涅槃之战 | DIGITAL VANTAGE MEDIA LIMITED（代表醉火劇場） | Drama Rápido |
+| B | `BcyPPLePo38` | 婚宴当天，董事长亲妈为我撑腰 | 婚宴当天，董事长亲妈为我撑腰 LBKZ | KK Culture | Sokak Ejderi |
+| D | `8M-WZcIO9nM` | 高手无敌，女神带娃找上门 | 高手无敌，女神带娃找上门70 开启CID | GroundFinder Studio | दंगल कहानियाँ |
+| B | `6Ska7ioGEQo` | 锦鲤扶凤归 | 同左 | YB Media | Лунная Фея Студия |
+
+13 张截图逐张核对，均为「版权主张详细信息」弹窗、有主张方、版权-影像、全球禁播；其中 4 条影响写的是「创收方式可能受限」（`我靠婴语满级成婆家团宠`、`新婚夜被赐死，火爆医妃她有喜了`、`可恶，怎么到处都是长公主的鱼`、`不悔相思寄南乔`），其余 9 条为「不符合创收条件」。
+
+去重说明：`mLxjcj-7tZc` 与 12-23 的 `DGEIXjGbK28` 同剧不同频道，`yXLRIt79_2A` 与 12-16 已提交的 `lvEcqKIpAAA`/`CIXUFzBb8rg` 同剧不同频道，均在备注注明。
+
+当日 35 条禁播的去向：新增 13（全部提交）、已提交过仍禁播 15、仅音乐/音乐+视频 7。台账见 `提交结果/处理明细-20261225.csv`。
+
+## 上一批（2026-12-24，已提交）
 
 数据源仍为 `进度\今日有问题.csv`（188 条，09:48 更新），`结果\电脑*\表.csv` 依旧未更新（A/C 12-17、B/D 12-18），**因此本批无法按表判定所属电脑**，改按 `频道状态.csv` 的邮箱/级别登记。新增 **1 条**，提交成功，清单至 72 行。
 
