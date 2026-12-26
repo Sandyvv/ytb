@@ -10,6 +10,14 @@
 
 > **镜像同步（2026-12-24 起）**：本仓库的清单、排除记录、提交结果与每日台账同步到 `Sandyvv/ytb` 的 `解禁/` 目录（该目录另有 `README-口径.md` 副本与 `任务记录.md`）。本仓库仍是主档，每日先在本仓库更新，再复制到 `ytb/解禁/` 并 push。
 
+> **云端台账（2026-12-26 起）**：本仓库仍是可审计的主档，同时由解禁智能体把条目写进 Supabase（项目 `blorkoavsvvbzytcznss`）供控制台与云端试用页只读，表结构见 `unban_schema.sql`：
+> - `unban_items`：一视频ID一行（提交剧名、表内原剧名、主张方、频道/UID、电脑、截图路径、提交次数与时间、提交状态、解禁状态）
+> - `unban_daily`：每日处置流水，对应 `提交结果/处理明细-YYYYMMDD.csv`
+> - `unban_commands`：网页前端下给解禁智能体的指令（`submit_new/resubmit/hold/release/verify/sync/note/pause`），智能体每次巡检先取 `pending` 并回写 `result`
+> - `v_unban_summary`：累计/待提交/已提交/失败/暂缓/已解开/今日条数，控制台与 hub 只读这一行，不再各自算
+>
+> 同步入口：`node sync_unban.js [YYYY-MM-DD]`（读本仓库 + `ytb/进度/`）；指令入口：`node unban_cmd.js list|take|done|post`。
+
 ## 目录
 
 | 路径 | 说明 |
