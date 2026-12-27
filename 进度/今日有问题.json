@@ -1,19 +1,19 @@
 {
   "date": "2026-12-27",
-  "total": 179,
+  "total": 187,
   "byKind": {
-    "版权问题": 53,
-    "禁播": 46,
-    "已改政策": 78,
+    "版权问题": 54,
+    "禁播": 48,
+    "已改政策": 83,
     "黄标": 2
   },
   "byClaim": {
-    "仅音乐": 54,
-    "仅视频": 43,
+    "仅音乐": 55,
+    "仅视频": 45,
     "音乐+视频": 2
   },
-  "checkedChannels": 323,
-  "shots": 45,
+  "checkedChannels": 336,
+  "shots": 47,
   "videos": [
     {
       "email": "nobitaafang@gmail.com",
@@ -2520,6 +2520,118 @@
       "link": "https://www.youtube.com/watch?v=P1oxYOLUpiI",
       "shot": "P1oxYOLUpiI.png",
       "shotPath": "D:\\grok\\_b_trial\\四台开跑\\禁播收集四台\\data\\结果\\电脑D\\screenshots\\P1oxYOLUpiI.png"
+    },
+    {
+      "email": "bankas2234@gmail.com",
+      "channel": "Murciélago Urbano",
+      "kind": "版权问题",
+      "claimCase": "仅音乐",
+      "drama": "Audiomachine；Kang Min Goo；瀬川英史",
+      "musicCount": 3,
+      "policy": "",
+      "videoId": "iS2vwasCnS8",
+      "title": "El artesano de papel encuentra un libro que cambia su destino y revela un secreto familiar",
+      "link": "https://www.youtube.com/watch?v=iS2vwasCnS8",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "jinsunflower123@gmail.com",
+      "channel": "Alpha Legend Drama",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "Jowo202602",
+      "musicCount": "",
+      "policy": "Jowo202602",
+      "videoId": "mmeVlhOfzoQ",
+      "title": "English Dub Arrives! Written Off as Lazy, He Awakens a Cheat System and Becomes Unstoppable!",
+      "link": "https://www.youtube.com/watch?v=mmeVlhOfzoQ",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "pudada258@gmail.com",
+      "channel": "حكاية العقد",
+      "kind": "禁播",
+      "claimCase": "仅视频",
+      "drama": "锦鲤扶凤归",
+      "musicCount": 0,
+      "policy": "",
+      "videoId": "sFQIw6fukUc",
+      "title": "بذكاءٍ خارق، قلبت مصير القصر وأعادت الملكة المنفية إلى عرشها!",
+      "link": "https://www.youtube.com/watch?v=sFQIw6fukUc",
+      "shot": "sFQIw6fukUc.png",
+      "shotPath": "D:\\grok\\_b_trial\\四台开跑\\禁播收集四台\\data\\结果\\电脑D\\screenshots\\sFQIw6fukUc.png"
+    },
+    {
+      "email": "pudada258@gmail.com",
+      "channel": "حكاية العقد",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "W8JBTSp8-gI",
+      "title": "وريثة حقيقية تعود بعد ألف عام... وتكشف سرًّا يغيّر مصير العائلة!",
+      "link": "https://www.youtube.com/watch?v=W8JBTSp8-gI",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "Zero to King",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "MXEpZWniAgs",
+      "title": "[ENG DUB] The New Barista Kept Messing Up... Until Her “Mistake” Became a Hit!",
+      "link": "https://www.youtube.com/watch?v=MXEpZWniAgs",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "Latidos de Drama",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "Jowo202602",
+      "musicCount": "",
+      "policy": "Jowo202602",
+      "videoId": "DOuIEwvXnuM",
+      "title": "Renacio con un recetario divino: su ganso atrae genios; ¿salvara a su madre? | Completa",
+      "link": "https://www.youtube.com/watch?v=DOuIEwvXnuM",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "jinsunflower123@gmail.com",
+      "channel": "DhadkanVerse",
+      "kind": "禁播",
+      "claimCase": "仅视频",
+      "drama": "永远再见，慕先生",
+      "musicCount": 0,
+      "policy": "",
+      "videoId": "UpIsxgg5lKc",
+      "title": "7 Saal Baad Pehle Pyaar Se Mili, Uske Bhai Se Ishq—Maa Ki Maut Ka Raaz | Full Movie",
+      "link": "https://www.youtube.com/watch?v=UpIsxgg5lKc",
+      "shot": "UpIsxgg5lKc.png",
+      "shotPath": "D:\\grok\\_b_trial\\四台开跑\\禁播收集四台\\data\\结果\\电脑C\\screenshots\\UpIsxgg5lKc.png"
+    },
+    {
+      "email": "jinsunflower123@gmail.com",
+      "channel": "DhadkanVerse",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "Jowo202602",
+      "musicCount": "",
+      "policy": "Jowo202602",
+      "videoId": "O0mqwRFbzFQ",
+      "title": "रेस्तराँ छिनने के बाद उसने ठेले से बनाई पहचान—असली स्वाद ने पलटी बाज़ी | पूर्ण संस्करण",
+      "link": "https://www.youtube.com/watch?v=O0mqwRFbzFQ",
+      "shot": "",
+      "shotPath": ""
     }
   ]
 }
