@@ -1,19 +1,19 @@
 {
   "date": "2026-12-28",
-  "total": 149,
+  "total": 156,
   "byKind": {
-    "版权问题": 38,
-    "禁播": 55,
-    "已改政策": 55,
+    "版权问题": 41,
+    "禁播": 56,
+    "已改政策": 58,
     "黄标": 1
   },
   "byClaim": {
-    "仅音乐": 40,
-    "仅视频": 50,
+    "仅音乐": 43,
+    "仅视频": 51,
     "音乐+视频": 3
   },
-  "checkedChannels": 327,
-  "shots": 53,
+  "checkedChannels": 336,
+  "shots": 54,
   "videos": [
     {
       "email": "alwlw1844@gmail.com",
@@ -2100,6 +2100,104 @@
       "link": "https://www.youtube.com/watch?v=P1oxYOLUpiI",
       "shot": "P1oxYOLUpiI.png",
       "shotPath": "D:\\grok\\_b_trial\\四台开跑\\禁播收集四台\\data\\结果\\电脑D\\screenshots\\P1oxYOLUpiI.png"
+    },
+    {
+      "email": "bankas2234@gmail.com",
+      "channel": "Écho des Rêves",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "Jowo202602",
+      "musicCount": "",
+      "policy": "Jowo202602",
+      "videoId": "47KQbcWHfIo",
+      "title": "Il avait quitté les clans… un secret le ramène au cœur de Shanghai",
+      "link": "https://www.youtube.com/watch?v=47KQbcWHfIo",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "lsloli111222@gmail.com",
+      "channel": "ملكة الغد",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "-LzCLTGrNVM",
+      "title": "سخروا من زوجة القرية، فأظهرت سرّ قدرتها على مضاعفة كل شيء وقلبت حياتها... القصة كاملة",
+      "link": "https://www.youtube.com/watch?v=-LzCLTGrNVM",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "Zero to King",
+      "kind": "版权问题",
+      "claimCase": "仅音乐",
+      "drama": "王赫野",
+      "musicCount": 1,
+      "policy": "",
+      "videoId": "iV6kBcn7pB4",
+      "title": "[ENG DUB] He Quit Firefighting—Then One Blaze Awoke the Hero Who Saved His Block!",
+      "link": "https://www.youtube.com/watch?v=iV6kBcn7pB4",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "प्यार का करार",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "Yj8hb8QGOLw",
+      "title": "जिसे सबने कमज़ोर समझा, वही निकली हवेली की असली वारिस—अब बदलेगा पूरा खेल | पूरी कहानी",
+      "link": "https://www.youtube.com/watch?v=Yj8hb8QGOLw",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "nobitaafang@gmail.com",
+      "channel": "Savaşçı Kodu",
+      "kind": "禁播",
+      "claimCase": "仅视频",
+      "drama": "野路子 01_EP15_播出版开启CID",
+      "musicCount": 0,
+      "policy": "",
+      "videoId": "F1CI9s_B29w",
+      "title": "Bir Lider, Çekçekçinin Bedeninde Uyandı! Büyük Sır Perdesi Aralanıyor",
+      "link": "https://www.youtube.com/watch?v=F1CI9s_B29w",
+      "shot": "F1CI9s_B29w.png",
+      "shotPath": "D:\\grok\\_b_trial\\四台开跑\\禁播收集四台\\data\\结果\\电脑A\\screenshots\\F1CI9s_B29w.png"
+    },
+    {
+      "email": "nobitaafang@gmail.com",
+      "channel": "Savaşçı Kodu",
+      "kind": "版权问题",
+      "claimCase": "仅音乐",
+      "drama": "KIM TEA HWAN, PARK SE JUN",
+      "musicCount": 1,
+      "policy": "",
+      "videoId": "-UMVCg-B724",
+      "title": "45 Yıl Sonra Milyarder Ailesini Buldu, Ama Gerçek Kimliği Saklandı!",
+      "link": "https://www.youtube.com/watch?v=-UMVCg-B724",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "nobitaafang@gmail.com",
+      "channel": "पावर सिस्टम",
+      "kind": "版权问题",
+      "claimCase": "仅音乐",
+      "drama": "원다희",
+      "musicCount": 1,
+      "policy": "",
+      "videoId": "TUXc5GuWivo",
+      "title": "सबने उसे साधारण खिलाड़ी समझा, फाइनल में उसकी असली पहचान ने सबको चौंका दिया! पूरी कहानी",
+      "link": "https://www.youtube.com/watch?v=TUXc5GuWivo",
+      "shot": "",
+      "shotPath": ""
     }
   ]
 }
