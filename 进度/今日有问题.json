@@ -1,19 +1,19 @@
 {
   "date": "2026-12-30",
-  "total": 179,
+  "total": 183,
   "byKind": {
-    "禁播": 40,
-    "已改政策": 76,
+    "禁播": 41,
+    "已改政策": 79,
     "版权问题": 62,
     "黄标": 1
   },
   "byClaim": {
-    "仅视频": 34,
+    "仅视频": 35,
     "仅音乐": 67,
     "音乐+视频": 1
   },
-  "checkedChannels": 313,
-  "shots": 35,
+  "checkedChannels": 319,
+  "shots": 36,
   "videos": [
     {
       "email": "nobitaafang@gmail.com",
@@ -2518,6 +2518,62 @@
       "videoId": "M-YZBIIEtA8",
       "title": "They Agreed to a Marriage of Convenience—Then He Fell First | Full Movie",
       "link": "https://www.youtube.com/watch?v=M-YZBIIEtA8",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "alwlw1844@gmail.com",
+      "channel": "Softheart Verse Vignettes",
+      "kind": "禁播",
+      "claimCase": "仅视频",
+      "drama": "新婚夜被赐死，火爆医妃她有喜了",
+      "musicCount": 0,
+      "policy": "",
+      "videoId": "qknq0ZTsD14",
+      "title": "A Stand-In Bride Saw Through the Prince’s Condition—Then Uncovered a Hidden Plot",
+      "link": "https://www.youtube.com/watch?v=qknq0ZTsD14",
+      "shot": "qknq0ZTsD14.png",
+      "shotPath": "D:\\grok\\_b_trial\\四台开跑\\禁播收集四台\\data\\结果\\电脑A\\screenshots\\qknq0ZTsD14.png"
+    },
+    {
+      "email": "nobitaafang@gmail.com",
+      "channel": "Reina del Tiempo",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "Jowo202602",
+      "musicCount": "",
+      "policy": "Jowo202602",
+      "videoId": "-spLa3Xmh7o",
+      "title": "La contrataron para cuidar al CEO ciego, pero su fuerza lo deja sin palabras | Historia completa",
+      "link": "https://www.youtube.com/watch?v=-spLa3Xmh7o",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "lsloli111222@gmail.com",
+      "channel": "Retour du Guerrie",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "Wo7ep7vFdeI",
+      "title": "Il offre un repas à un mendiant… et reçoit le don qui change son destin !",
+      "link": "https://www.youtube.com/watch?v=Wo7ep7vFdeI",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "jinsunflower123@gmail.com",
+      "channel": "Zehirli Söz",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "Jowo202602",
+      "musicCount": "",
+      "policy": "Jowo202602",
+      "videoId": "7B3d46jRln0",
+      "title": "Evlendiği Gün Sistemi Uyandı: Taşralı İşçi, Gizli Yetenekleriyle Zirveye Yükseldi",
+      "link": "https://www.youtube.com/watch?v=7B3d46jRln0",
       "shot": "",
       "shotPath": ""
     }
