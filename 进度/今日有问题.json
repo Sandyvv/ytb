@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
-  "total": 190,
+  "total": 191,
   "byKind": {
     "禁播": 44,
-    "已改政策": 82,
+    "已改政策": 83,
     "版权问题": 63,
     "黄标": 1
   },
@@ -12,7 +12,7 @@
     "仅音乐": 68,
     "音乐+视频": 1
   },
-  "checkedChannels": 335,
+  "checkedChannels": 336,
   "shots": 39,
   "videos": [
     {
@@ -2672,6 +2672,20 @@
       "videoId": "8H4Fl9rW43E",
       "title": "स्वर्गलोक की अनोखी शक्ति बनी सम्राट की उत्तराधिकारी—राजदरबार में छाया हँसी और बदलाव!",
       "link": "https://www.youtube.com/watch?v=8H4Fl9rW43E",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "pudada258@gmail.com",
+      "channel": "حكاية العقد",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "SyvVh-iWU_g",
+      "title": "اكتشفت مصيرها وبدأت من جديد… فهل يكسب القائد قلبها بعد فوات الأوان؟",
+      "link": "https://www.youtube.com/watch?v=SyvVh-iWU_g",
       "shot": "",
       "shotPath": ""
     }
