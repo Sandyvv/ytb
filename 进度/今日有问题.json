@@ -1,18 +1,18 @@
 {
   "date": "2026-12-31",
-  "total": 119,
+  "total": 126,
   "byKind": {
-    "禁播": 40,
-    "版权问题": 55,
-    "已改政策": 23,
+    "禁播": 42,
+    "版权问题": 56,
+    "已改政策": 27,
     "黄标": 1
   },
   "byClaim": {
-    "仅视频": 38,
-    "仅音乐": 57
+    "仅视频": 40,
+    "仅音乐": 58
   },
-  "checkedChannels": 331,
-  "shots": 38,
+  "checkedChannels": 336,
+  "shots": 40,
   "videos": [
     {
       "email": "alwlw1844@gmail.com",
@@ -1677,6 +1677,104 @@
       "videoId": "YTiU5O4eUQQ",
       "title": "قبل زفافها، صارت ملكةً فجأة… فتحالفت مع وليّ العهد السابق لكشف سرّ العرش!",
       "link": "https://www.youtube.com/watch?v=YTiU5O4eUQQ",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "lsloli111222@gmail.com",
+      "channel": "ملكة الغد",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "-Lk2XA7QHLw",
+      "title": "عاد الوريث المتخفي بعد سنوات، والتقى وريثةً تخفي سرًا يقلب مصير المملكة | الحلقات كاملة",
+      "link": "https://www.youtube.com/watch?v=-Lk2XA7QHLw",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "jinsunflower123@gmail.com",
+      "channel": "إمبراطورية التحدي",
+      "kind": "禁播",
+      "claimCase": "仅视频",
+      "drama": "婚夜，燃尽",
+      "musicCount": 0,
+      "policy": "",
+      "videoId": "YPxjSh5h_PE",
+      "title": "زواج بلا مشاعر... لكن الزوج البارد كان أول من طلب مكانًا في قلبها | القصة كاملة",
+      "link": "https://www.youtube.com/watch?v=YPxjSh5h_PE",
+      "shot": "YPxjSh5h_PE.png",
+      "shotPath": "D:\\grok\\_b_trial\\四台开跑\\禁播收集四台\\data\\结果\\电脑C\\screenshots\\YPxjSh5h_PE.png"
+    },
+    {
+      "email": "pudada258@gmail.com",
+      "channel": "Хроники Золотых Родов",
+      "kind": "禁播",
+      "claimCase": "仅视频",
+      "drama": "糟糕！大馋丫头心声藏不住啦ICD",
+      "musicCount": 0,
+      "policy": "",
+      "videoId": "wgTOCRoNX2U",
+      "title": "Год тихого брака: холодный босс услышал мысли жены и раскрыл её тайну! Полная версия",
+      "link": "https://www.youtube.com/watch?v=wgTOCRoNX2U",
+      "shot": "wgTOCRoNX2U.png",
+      "shotPath": "D:\\grok\\_b_trial\\四台开跑\\禁播收集四台\\data\\结果\\电脑D\\screenshots\\wgTOCRoNX2U.png"
+    },
+    {
+      "email": "pudada258@gmail.com",
+      "channel": "Хроники Золотых Родов",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "CwYCJL9MZlE",
+      "title": "Пять лет в тени — и опальная княгиня вернулась: браслет доставляет ей всё | Полная версия",
+      "link": "https://www.youtube.com/watch?v=CwYCJL9MZlE",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "DilRani Kahani",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "Jowo202602",
+      "musicCount": "",
+      "policy": "Jowo202602",
+      "videoId": "bmU-UJwXfx8",
+      "title": "सबने उसे साधारण समझा, पर उसकी छिपी ताकत सामने आते ही पूरा खेल पलट गया | पूरी कहानी",
+      "link": "https://www.youtube.com/watch?v=bmU-UJwXfx8",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "DilRani Kahani",
+      "kind": "版权问题",
+      "claimCase": "仅音乐",
+      "drama": "Henry Mancini",
+      "musicCount": 1,
+      "policy": "",
+      "videoId": "PkoE3C-d5Rg",
+      "title": "जिस वैद्य की वह प्रशंसक थी, वही उसका मंगेतर निकला! पूरी कहानी",
+      "link": "https://www.youtube.com/watch?v=PkoE3C-d5Rg",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "प्यार का करार",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "ZQBwOh3RU3A",
+      "title": "कमज़ोर समझी गई रईस बहू की वापसी ने पलट दी बाज़ी—पूरा संकलन",
+      "link": "https://www.youtube.com/watch?v=ZQBwOh3RU3A",
       "shot": "",
       "shotPath": ""
     }
