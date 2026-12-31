@@ -1,18 +1,18 @@
 {
   "date": "2027-01-01",
-  "total": 109,
+  "total": 114,
   "byKind": {
-    "已改政策": 48,
-    "版权问题": 33,
+    "已改政策": 52,
+    "版权问题": 34,
     "禁播": 27,
     "黄标": 1
   },
   "byClaim": {
-    "仅音乐": 35,
+    "仅音乐": 36,
     "仅视频": 23,
     "音乐+视频": 2
   },
-  "checkedChannels": 329,
+  "checkedChannels": 334,
   "shots": 25,
   "videos": [
     {
@@ -1538,6 +1538,76 @@
       "videoId": "aP0KAuVLksA",
       "title": "في لحظة مصيرية، انتقلت أفكار مؤسسٍ عظيم إلى حاكم… فهل يغيّر مصير البلاد؟",
       "link": "https://www.youtube.com/watch?v=aP0KAuVLksA",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "pudada258@gmail.com",
+      "channel": "Aşkın Sözü",
+      "kind": "版权问题",
+      "claimCase": "仅音乐",
+      "drama": "成為夫妻",
+      "musicCount": 1,
+      "policy": "",
+      "videoId": "OQul12NpMjM",
+      "title": "Ailesi onu geri plana itti; yeni çevresi destekledi, o zirveye çıktı | Tam Bölüm",
+      "link": "https://www.youtube.com/watch?v=OQul12NpMjM",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "DilRani Kahani",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "Jowo202602",
+      "musicCount": "",
+      "policy": "Jowo202602",
+      "videoId": "wfVFj4GmgXc",
+      "title": "हीटर मैकेनिक बना साइबर-ठगी के खिलाफ अहम साथी—अब खुलेगा पूरा नेटवर्क | पूरी कहानी",
+      "link": "https://www.youtube.com/watch?v=wfVFj4GmgXc",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "Zero to King",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "TPnw3S_MJf8",
+      "title": "[ENG DUB] They Mocked the Quiet Bodyguard—Then His Real Identity Shocked Everyone",
+      "link": "https://www.youtube.com/watch?v=TPnw3S_MJf8",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "mocindy930@gmail.com",
+      "channel": "प्यार का करार",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "Okv-QAR7dio",
+      "title": "परिवार बचाने निकली, रहस्यमयी कारोबारी ने पाँच साल पहले ही उसे चुन लिया था! पूरी कहानी",
+      "link": "https://www.youtube.com/watch?v=Okv-QAR7dio",
+      "shot": "",
+      "shotPath": ""
+    },
+    {
+      "email": "alwlw1844@gmail.com",
+      "channel": "Kroniki Złotych Rodzin",
+      "kind": "已改政策",
+      "claimCase": "",
+      "drama": "20260317红果短剧禁播政策",
+      "musicCount": "",
+      "policy": "20260317红果短剧禁播政策",
+      "videoId": "y9bPSbnujr0",
+      "title": "Dorosła kobieta przypomina mu twarz z rodzinnej tragedii — i znów staje po jej stronie",
+      "link": "https://www.youtube.com/watch?v=y9bPSbnujr0",
       "shot": "",
       "shotPath": ""
     }
